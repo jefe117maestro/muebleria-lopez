@@ -6,7 +6,6 @@ __pycache__/
 .Python
 build/
 develop-eggs/
-dist/
 downloads/
 eggs/
 .eggs/
@@ -40,8 +39,9 @@ npm-debug.log
 yarn-error.log
 
 # Build outputs
-dist/
 .cache/
+
+# NOTA: dist/ NO está ignorado porque Railway necesita servir el frontend compilado
 
 # Environment
 .env
