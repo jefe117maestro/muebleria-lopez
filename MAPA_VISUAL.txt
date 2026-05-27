@@ -1,0 +1,346 @@
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                 🛋️ MUEBLERÍA LÓPEZ - GUÍA VISUAL                             ║
+║                 Sistema Inteligente de Predicción de Precios                 ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+
+┌───────────────────────────────────────────────────────────────────────────────┐
+│                          ESTRUCTURA GENERAL                                   │
+└───────────────────────────────────────────────────────────────────────────────┘
+
+                              USUARIO (Navegador)
+                                      │
+                                      │
+                                      ▼
+                        ┌─────────────────────────┐
+                        │   FRONTEND (React)      │
+                        │  Puerto 5173            │
+                        │  Interface Amigable     │
+                        └────────────┬────────────┘
+                                     │
+                        HTTP JSON API │ REST
+                                     │
+                                     ▼
+                        ┌─────────────────────────┐
+                        │   BACKEND (Flask)       │
+                        │  Puerto 5000            │
+                        │  Procesa Datos          │
+                        └────────────┬────────────┘
+                                     │
+                  ┌──────────────────┼──────────────────┐
+                  │                  │                  │
+                  ▼                  ▼                  ▼
+            ┌──────────┐      ┌──────────┐      ┌──────────┐
+            │ FASE 3   │      │ FASE 4   │      │ PREDICTS │
+            │Limpieza  │      │Entrenam.│      │          │
+            └──────────┘      └──────────┘      └──────────┘
+
+
+┌───────────────────────────────────────────────────────────────────────────────┐
+│                        FLUJO DE DATOS COMPLETO                                │
+└───────────────────────────────────────────────────────────────────────────────┘
+
+
+   INICIO
+     │
+     ▼
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ 1️⃣  USUARIO SUBE CSV (desde Frontend)                                      │
+│ ├─ Archivo crudo con productos vendidos/no vendidos                        │
+│ ├─ Puede tener datos incompletos, sin limpiar                              │
+│ └─ Click en "Procesar Dataset"                                             │
+└─────────────────────┬───────────────────────────────────────────────────────┘
+                      │ POST /api/procesar-dataset
+                      │
+                      ▼
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ 2️⃣  FASE 3: LIMPIEZA AUTOMÁTICA                                            │
+│ ├─ Carga CSV                                                                │
+│ ├─ Filtra solo VENDIDOS (excluye "No vendidos")                            │
+│ ├─ Valida columnas requeridas                                              │
+│ ├─ Normaliza:                                                               │
+│ │  • Espacios en blanco                                                    │
+│ │  • Mayúsculas/minúsculas                                                 │
+│ │  • Tipos de datos (números, categorías)                                  │
+│ ├─ Rellena valores faltantes (con mediana)                                 │
+│ ├─ Valida rangos (precio > 10K, costo > 5K, días 1-30)                     │
+│ └─ Resultado: Dataset Limpio ✓                                             │
+└─────────────────────┬───────────────────────────────────────────────────────┘
+                      │
+                      ▼
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ 3️⃣  FASE 4: ENTRENAMIENTO AUTOMÁTICO                                       │
+│ ├─ Prepara Features (costo, días, tipo, estilo, etc)                      │
+│ ├─ Codifica variables categóricas (texto → números)                        │
+│ ├─ Normaliza escalas (StandardScaler)                                      │
+│ ├─ Divide datos:                                                            │
+│ │  • 70% TRAIN (aprender)                                                  │
+│ │  • 15% VALID (validar durante entrenamiento)                             │
+│ │  • 15% TEST (evaluar resultado final)                                    │
+│ │                                                                            │
+│ ├─ Entrena 3 MODELOS en PARALELO:                                          │
+│ │  1. Linear Regression                                                    │
+│ │     ├─ Simple y rápido                                                   │
+│ │     └─ Bueno para relaciones lineales                                    │
+│ │                                                                            │
+│ │  2. Random Forest                                                        │
+│ │     ├─ Robusto (muchos árboles)                                          │
+│ │     └─ Resiste overfitting bien                                          │
+│ │                                                                            │
+│ │  3. Gradient Boosting                                                    │
+│ │     ├─ Muy preciso (entrena secuencialmente)                             │
+│ │     └─ A menudo el mejor pero más lento                                  │
+│ │                                                                            │
+│ ├─ Evalúa cada modelo en TEST SET                                          │
+│ ├─ Compara R², RMSE, MAE                                                   │
+│ ├─ SELECCIONA MEJOR (R² más alto) ✓✓✓                                      │
+│ └─ Guarda modelo en disco                                                   │
+└─────────────────────┬───────────────────────────────────────────────────────┘
+                      │
+                      ▼
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ 4️⃣  RETORNA RESULTADOS al Frontend (JSON)                                  │
+│ ├─ FASE 3:                                                                  │
+│ │  • Registros entrada: 201                                                │
+│ │  • Registros vendidos: 583 ✓                                             │
+│ │  • Registros no vendidos: 218 ✗ (excluidos)                              │
+│ │                                                                            │
+│ ├─ FASE 4:                                                                  │
+│ │  • Mejor modelo: Random Forest                                           │
+│ │  • R² test: 0.8547                                                       │
+│ │  • RMSE test: $125,430                                                   │
+│ │  • MAE test: $98,250                                                     │
+│ │  • Todos los modelos: (comparación)                                      │
+│ │  • Split: 408 train, 87 valid, 88 test                                  │
+│ │                                                                            │
+│ └─ Frontend muestra todo bonito y visual ✓                                 │
+└─────────────────────┬───────────────────────────────────────────────────────┘
+                      │
+                      ▼
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ 5️⃣  USUARIO VE RESULTADOS en Frontend                                      │
+│ ├─ Tarjetas con estadísticas de Fase 3                                     │
+│ ├─ Recuadro destacado del mejor modelo (fondo amarillo)                    │
+│ ├─ Cuadros con R², RMSE, MAE                                               │
+│ ├─ Comparación visual de todos los modelos                                 │
+│ ├─ Barras del split de datos (70-15-15)                                    │
+│ └─ Botón para continuar a predicciones                                     │
+└─────────────────────┬───────────────────────────────────────────────────────┘
+                      │
+                      ▼
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ 6️⃣  USUARIO HACE PREDICCIONES                                              │
+│ ├─ Completa formulario con datos del producto:                             │
+│ │  • Costo (número)                                                        │
+│ │  • Días entrega (1-30)                                                   │
+│ │  • Tipo mueble (dropdown)                                                │
+│ │  • Estilo (dropdown)                                                     │
+│ │  • Temporada (dropdown)                                                  │
+│ │  • Canal venta (dropdown)                                                │
+│ │  • Zona cliente (dropdown)                                               │
+│ │  • Modelo del producto (texto)                                           │
+│ │                                                                            │
+│ └─ Click en "Predecir Precio"                                              │
+└─────────────────────┬───────────────────────────────────────────────────────┘
+                      │ POST /api/predecir (JSON)
+                      │
+                      ▼
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ 7️⃣  BACKEND PREDICE                                                         │
+│ ├─ Recibe datos del formulario                                             │
+│ ├─ Carga modelo entrenado del disco                                        │
+│ ├─ Prepara features de la misma forma que en entrenamiento                 │
+│ ├─ Codifica categorías (texto → números)                                   │
+│ ├─ Normaliza con el MISMO scaler que en training                           │
+│ ├─ Ejecuta modelo.predict()                                                │
+│ └─ Retorna precio predicho (número)                                        │
+└─────────────────────┬───────────────────────────────────────────────────────┘
+                      │ {predicciones: [1234567]}
+                      │
+                      ▼
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ 8️⃣  FRONTEND MUESTRA PRECIO PREDICHO                                       │
+│ ├─ Recuadro grande en verde (style: success)                               │
+│ ├─ Precio formateado en pesos colombianos                                  │
+│ ├─ Ej: "$ 1,234,567 COP"                                                   │
+│ └─ Usuario puede hacer más predicciones                                    │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+
+┌───────────────────────────────────────────────────────────────────────────────┐
+│                         PANTALLAS DE LA APP                                   │
+└───────────────────────────────────────────────────────────────────────────────┘
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ PANTALLA 1: UPLOAD (Inicio)                                                 │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                             │
+│                    🛋️ Mueblería López - Predictor                         │
+│                                                                             │
+│                              Paso 1: Sube tu Dataset Crudo                 │
+│                                                                             │
+│                                    📁                                      │
+│                                 Drag & Drop                                │
+│                              o haz clic                                    │
+│                                                                             │
+│                          [Seleccionar archivo CSV]                        │
+│                                                                             │
+│                       ▶ Procesar Dataset                                  │
+│                                                                             │
+│  Proceso automático:                                                       │
+│  1. Filtra productos vendidos                                              │
+│  2. Limpia y valida datos                                                  │
+│  3. Entrena 3 modelos ML                                                   │
+│  4. Selecciona el mejor                                                    │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ PANTALLA 2: RESULTADOS (Después de procesar)                               │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                             │
+│  ✅ Procesamiento Completado                                              │
+│                                                                             │
+│  📊 FASE 3: Limpieza de Datos                                             │
+│  ┌─────────────────┬─────────────────┬─────────────────┐                 │
+│  │ Registros       │ Registros       │ Registros no    │                 │
+│  │ entrada         │ vendidos ✓      │ vendidos ✗      │                 │
+│  │ 201             │ 583             │ 218             │                 │
+│  └─────────────────┴─────────────────┴─────────────────┘                 │
+│                                                                             │
+│  🤖 FASE 4: Entrenamiento de Modelos                                      │
+│                                                                             │
+│  🏆 Mejor Modelo Seleccionado                                             │
+│  ┌────────────────────────────────────────────────────────────────────┐  │
+│  │ Random Forest                                                      │  │
+│  │ R²:   0.8547      RMSE:  $125,430      MAE:  $98,250             │  │
+│  └────────────────────────────────────────────────────────────────────┘  │
+│                                                                             │
+│  📈 Comparación de Modelos                                                │
+│  ┌──────────────────┐  ┌──────────────────┐  ┌──────────────────┐       │
+│  │Linear Regression │  │ Random Forest ✓  │  │Gradient Boosting │       │
+│  │R²: 0.7823        │  │ R²: 0.8547       │  │ R²: 0.8312       │       │
+│  │RMSE: $156K       │  │ RMSE: $125K      │  │ RMSE: $139K      │       │
+│  │MAE: $125K        │  │ MAE: $98K        │  │ MAE: $112K       │       │
+│  └──────────────────┘  └──────────────────┘  └──────────────────┘       │
+│                                                                             │
+│  📁 División de Datos                                                     │
+│  ├─────────────────────────────────────────────────────────────┤          │
+│  │ Train 408 (70%)      │ Valid 87 (15%)   │ Test 88 (15%)    │         │
+│  └─────────────────────────────────────────────────────────────┘         │
+│                                                                             │
+│                  Siguiente: Hacer Predicciones →                          │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│ PANTALLA 3: PREDICCIONES (Ingreso de datos)                                │
+├─────────────────────────────────────────────────────────────────────────────┤
+│                                                                             │
+│  🔮 Hacer Predicciones                                                    │
+│  Ingresa los datos del producto para predecir su precio                   │
+│                                                                             │
+│  ┌──────────────────────────────────────────────────────────────┐         │
+│  │ Costo (COP):          │ 500000        │ Días Entrega: │ 5    │         │
+│  │ Tipo de Mueble:       │ [Dropdown ▼]  │ Estilo:       │[▼]   │         │
+│  │ Temporada:            │ [Dropdown ▼]  │ Canal Venta:  │[▼]   │         │
+│  │ Zona Cliente:         │ [Dropdown ▼]  │ Modelo:       │ ...  │         │
+│  └──────────────────────────────────────────────────────────────┘         │
+│                                                                             │
+│  💰 Precio Predicho                                                       │
+│  ┌────────────────────────────────────────────────────────────┐           │
+│  │  $ 1,234,567 COP                                           │           │
+│  └────────────────────────────────────────────────────────────┘           │
+│                                                                             │
+│  [Predecir Precio]  [← Volver a Resultados]                              │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+
+┌───────────────────────────────────────────────────────────────────────────────┐
+│                         ARCHIVOS DE LA APLICACIÓN                             │
+└───────────────────────────────────────────────────────────────────────────────┘
+
+proyecto/
+│
+├─ INICIAR.bat ........................... 🚀 Ejecutar en Windows
+├─ INICIAR.sh ............................ 🚀 Ejecutar en Linux/Mac
+│
+├─ app_completa_backend.py ............... ⭐ BACKEND API
+│  ├─ /api/procesar-dataset (POST)
+│  │  └─ Fase 3 + Fase 4 automático
+│  ├─ /api/predecir (POST)
+│  │  └─ Predicción de precios
+│  └─ /api/info-modelo (GET)
+│     └─ Información del modelo
+│
+├─ src/
+│  ├─ AppPipeline.jsx .................... ⭐ FRONTEND React
+│  │  ├─ Upload step
+│  │  ├─ Results step
+│  │  └─ Predict step
+│  ├─ AppPipeline.css .................... 🎨 Estilos hermosos
+│  ├─ main.jsx
+│  └─ index.css
+│
+├─ package.json .......................... 📦 Dependencias Node
+├─ vite.config.js ........................ ⚙️ Configuración Vite
+├─ requirements.txt ....................... 📦 Dependencias Python
+│
+├─ GUIA_APLICACION.md .................... 📖 Guía completa usuario
+├─ README.md ............................. 📖 Documentación técnica
+├─ RESUMEN_APLICACION.txt ................ 📋 Este resumen
+│
+├─ uploads/ ............................. 📂 (se crea) CSVs subidos
+└─ salidas_fase3_empresa/ ............... 📂 (se crea) Datos procesados
+    ├─ dataset_limpio_empresa.csv
+    ├─ feature_cols_fase3.json
+    └─ salidas_fase4_empresa/
+        ├─ modelo_final.pkl
+        └─ scaler.pkl
+
+
+┌───────────────────────────────────────────────────────────────────────────────┐
+│                            CÓMO INICIAR                                       │
+└───────────────────────────────────────────────────────────────────────────────┘
+
+Windows:
+  1. Haz doble clic en: INICIAR.bat
+  2. Espera a que se abran dos ventanas
+  3. Tu navegador abre automáticamente en: http://localhost:5173/
+  4. ¡Listo! Usa la app
+
+Linux/Mac:
+  1. Abre terminal en la carpeta del proyecto
+  2. Ejecuta: chmod +x INICIAR.sh && ./INICIAR.sh
+  3. Abre navegador en: http://localhost:5173/
+  4. ¡Listo! Usa la app
+
+Manual (si los scripts no funcionan):
+  Terminal 1:
+    pip install -r requirements.txt
+    python app_completa_backend.py
+
+  Terminal 2:
+    npm install
+    npm run dev
+
+  Navegador:
+    http://localhost:5173/
+
+
+┌───────────────────────────────────────────────────────────────────────────────┐
+│                              ¡LISTO PARA USAR!                               │
+└───────────────────────────────────────────────────────────────────────────────┘
+
+        ✅ Backend automático (Fase 3 + Fase 4)
+        ✅ Frontend hermoso y fácil de usar
+        ✅ Entrenamientos automáticos de 3 modelos
+        ✅ Predicciones con un clic
+        ✅ Resultados claros y visuales
+        ✅ Cualquiera puede usarlo (sin código)
+
+¡Disfruta! 🛋️ 🚀

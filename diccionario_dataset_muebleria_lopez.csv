@@ -1,0 +1,9 @@
+columna,descripcion
+precio,Precio unitario del mueble
+costo,Costo unitario del mueble
+unidades_vendidas,Cantidad de unidades vendidas
+stock_disponible,Cantidad de unidades en inventario
+dias_entrega,Tiempo de entrega en dias
+tipo_mueble,Categoria del mueble
+material,Material principal del mueble
+ganancia_por_unidad,Ganancia por unidad (precio - costo)

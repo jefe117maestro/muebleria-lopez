@@ -1,0 +1,852 @@
+fecha,dia,mes,año,hora,id_producto,tipo_mueble,producto_modelo,modelo_estilo,precio_cop,costo_cop,dias_entrega,temporada,canal_venta,zona_cliente,en_stock,vendido
+2023-10-02,2,10,2023,15:00:25,MBL-01783,Salas_Sofas,Sofa 2 puestos compacto,Funcional,1030659,601423,6,Primavera,En_linea,Rural,True,Si
+2023-10-02,2,10,2023,18:35:07,MBL-01129,Salas_Sofas,Sofa reclinable doble,Funcional,870839,711509,,Invierno,Tienda_fisica,Urbana,True,No
+2023-10-02,2,10,2023,09:54:11,MBL-00413,Otros_Muebles,Mueble para TV,Funcional,1911093,1513085,9,Primavera,En_linea,Suburbana,True,Si
+2023-10-03,3,10,2023,20:47:43,MBL-02208,Comedores_Mesas,Mesa de comedor en vidrio,Funcional,1745015,1009116,3,Primavera,Tienda_fisica,Rural,True,Si
+2023-10-04,4,10,2023,17:21:14,MBL-02371,Comedores_Mesas,Mesa de comedor en vidrio,Funcional,1374125,897097,3,Otono,Tienda_fisica,Rural,False,Si
+2023-10-04,4,10,2023,11:08:19,MBL-00538,Otros_Muebles,Biblioteca de madera,Rustico,645227,575637,4,Otono,En_linea,Urbana,False,Si
+2023-10-04,4,10,2023,11:45:55,MBL-00973,Salas_Sofas,Sofa 3 puestos moderno,Moderno,1518630,1129677,8,Otono,En_linea,Urbana,False,Si
+2023-10-04,4,10,2023,12:52:09,MBL-00926,Comedores_Mesas,Mesa de comedor 6 puestos,Funcional,240445,179807,4,Otono,Tienda_fisica,Suburbana,True,Si
+2023-10-05,5,10,2023,14:06:18,MBL-01673,Comedores_Mesas,Mesa extensible,Funcional,1762502,1194344,5,Invierno,Tienda_fisica,Rural,True,Si
+2023-10-05,5,10,2023,15:04:09,MBL-02145,Sillas,Silla escandinava,Moderno,1048102,819633,,Invierno,En_linea,Suburbana,False,No
+2023-10-06,6,10,2023,16:08:15,MBL-01672,Otros_Muebles,Escritorio sencillo,Funcional,1780354,1593300,5,Otono,Tienda_fisica,Suburbana,True,Si
+2023-10-06,6,10,2023,13:34:35,MBL-01387,Comedores_Mesas,Mesa extensible,Funcional,1592252,1379795,1,Primavera,En_linea,Rural,True,Si
+2023-10-06,6,10,2023,09:06:18,MBL-00078,Otros_Muebles,Escritorio sencillo,Funcional,333280,247093,,Otono,En_linea,Rural,True,No
+2023-10-06,6,10,2023,20:52:11,MBL-00755,Otros_Muebles,Escritorio sencillo,Funcional,450690,286135,8,Invierno,Tienda_fisica,Rural,False,Si
+2023-10-07,7,10,2023,12:01:28,MBL-01694,Sillas,Poltrona moderna,Moderno,463473,367117,2,Invierno,Tienda_fisica,Urbana,False,Si
+2023-10-07,7,10,2023,09:41:03,MBL-00131,Comedores_Mesas,Mesa de comedor 6 puestos,Funcional,951340,716440,5,Verano,Tienda_fisica,Rural,True,Si
+2023-10-07,7,10,2023,11:15:18,MBL-01979,Comedores_Mesas,Mesa extensible,Funcional,1770914,1306071,2,Invierno,Tienda_fisica,Urbana,True,Si
+2023-10-09,9,10,2023,16:11:28,MBL-01092,Comedores_Mesas,Mesa rectangular moderna,Moderno,1369364,780807,1,Primavera,Tienda_fisica,Urbana,False,Si
+2023-10-09,9,10,2023,08:23:24,MBL-01384,Sillas,Silla de madera tallada clasica,Clasico,664640,390927,1,Invierno,Tienda_fisica,Urbana,False,Si
+2023-10-10,10,10,2023,13:01:01,MBL-00540,Comedores_Mesas,Mesa auxiliar pequena,Funcional,432487,305976,,Primavera,Tienda_fisica,Suburbana,False,No
+2023-10-13,13,10,2023,16:52:25,MBL-00260,Comedores_Mesas,Mesa rectangular moderna,Moderno,374918,196787,,Verano,En_linea,Suburbana,False,No
+2023-10-14,14,10,2023,14:04:33,MBL-00348,Salas_Sofas,Sofa 2 puestos compacto,Funcional,281547,169041,4,Primavera,Tienda_fisica,Urbana,True,Si
+2023-10-17,17,10,2023,09:15:48,MBL-00375,Sillas,Silla tapizada en tela,Funcional,328140,266497,,Invierno,En_linea,Rural,False,No
+2023-10-30,30,10,2023,20:35:10,MBL-00529,Comedores_Mesas,Mesa extensible,Funcional,301476,231712,8,Primavera,En_linea,Rural,True,Si
+2023-11-01,1,11,2023,20:13:05,MBL-00106,Sillas,Silla tipo lounge,Moderno,648726,456996,3,Otono,Tienda_fisica,Rural,True,Si
+2023-11-01,1,11,2023,07:22:26,MBL-00856,Comedores_Mesas,Mesa de comedor en vidrio,Funcional,543238,288345,,Invierno,Tienda_fisica,Urbana,True,No
+2023-11-01,1,11,2023,19:43:19,MBL-01827,Salas_Sofas,Sofa cama sencillo,Funcional,275512,140188,7,Verano,En_linea,Suburbana,True,Si
+2023-11-01,1,11,2023,11:57:17,MBL-01544,Salas_Sofas,Sofa 3 puestos moderno,Moderno,661813,494875,,Invierno,Tienda_fisica,Urbana,False,No
+2023-11-02,2,11,2023,16:04:44,MBL-02481,Comedores_Mesas,Mesa redonda comedor,Funcional,696382,620416,2,Primavera,Tienda_fisica,Urbana,False,Si
+2023-11-03,3,11,2023,11:00:28,MBL-01469,Salas_Sofas,Sofa tapizado en tela,Funcional,1767356,1299609,,Primavera,En_linea,Suburbana,False,No
+2023-11-03,3,11,2023,07:55:25,MBL-01399,Comedores_Mesas,Mesa redonda comedor,Funcional,1310861,938732,5,Verano,Tienda_fisica,Rural,False,Si
+2023-11-03,3,11,2023,20:39:24,MBL-01536,Sillas,Silla ergonomica,Moderno,419395,375513,,Invierno,Tienda_fisica,Urbana,True,No
+2023-11-03,3,11,2023,19:53:22,MBL-02261,Comedores_Mesas,Mesa extensible,Funcional,1592983,1104404,3,Otono,En_linea,Rural,False,Si
+2023-11-04,4,11,2023,14:47:47,MBL-01078,Sillas,Silla ergonomica,Moderno,1423365,990316,7,Primavera,Tienda_fisica,Suburbana,True,Si
+2023-11-04,4,11,2023,19:56:04,MBL-00564,Sillas,Silla giratoria,Funcional,226180,169513,6,Invierno,En_linea,Rural,False,Si
+2023-11-05,5,11,2023,16:24:32,MBL-00685,Otros_Muebles,Escritorio sencillo,Funcional,1872877,1322255,6,Primavera,Tienda_fisica,Urbana,True,Si
+2023-11-05,5,11,2023,19:48:15,MBL-02086,Salas_Sofas,Sofa 2 puestos compacto,Funcional,1096063,971392,,Verano,Tienda_fisica,Urbana,True,No
+2023-11-06,6,11,2023,07:27:23,MBL-00728,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,1631481,1046935,4,Invierno,En_linea,Suburbana,False,Si
+2023-11-06,6,11,2023,09:45:48,MBL-02041,Otros_Muebles,Estanteria moderna,Moderno,1731109,984537,,Invierno,En_linea,Rural,True,No
+2023-11-06,6,11,2023,18:26:37,MBL-01562,Comedores_Mesas,Mesa rectangular moderna,Moderno,626367,365878,7,Primavera,Tienda_fisica,Suburbana,True,Si
+2023-11-06,6,11,2023,14:49:43,MBL-01150,Salas_Sofas,Sofa curvo moderno,Moderno,1761130,1584705,,Primavera,Tienda_fisica,Urbana,True,No
+2023-11-07,7,11,2023,13:34:39,MBL-01410,Otros_Muebles,Escritorio sencillo,Funcional,1762888,1110769,5,Otono,En_linea,Rural,True,Si
+2023-11-07,7,11,2023,20:41:11,MBL-00592,Sillas,Silla plegable,Funcional,1353575,1195250,5,Otono,Tienda_fisica,Suburbana,True,Si
+2023-11-07,7,11,2023,16:02:27,MBL-00995,Comedores_Mesas,Mesa de centro,Funcional,849753,648887,5,Otono,Tienda_fisica,Suburbana,False,Si
+2023-11-09,9,11,2023,11:04:59,MBL-00690,Salas_Sofas,Sofa cama sencillo,Funcional,536679,437778,1,Otono,En_linea,Suburbana,False,Si
+2023-11-09,9,11,2023,16:11:36,MBL-01001,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,533239,327733,6,Primavera,En_linea,Urbana,False,Si
+2023-11-09,9,11,2023,19:58:54,MBL-00211,Otros_Muebles,Escritorio sencillo,Funcional,1187721,961171,3,Primavera,En_linea,Suburbana,False,Si
+2023-11-11,11,11,2023,07:52:28,MBL-01669,Salas_Sofas,Sofa 3 puestos moderno,Moderno,409460,256308,,Primavera,En_linea,Urbana,True,No
+2023-11-11,11,11,2023,18:06:07,MBL-00608,Otros_Muebles,Mueble para TV,Funcional,855686,430942,4,Verano,Tienda_fisica,Suburbana,False,Si
+2023-11-11,11,11,2023,14:10:26,MBL-02358,Salas_Sofas,Sofa cama sencillo,Funcional,319599,279721,1,Primavera,En_linea,Urbana,True,Si
+2023-11-11,11,11,2023,14:38:28,MBL-00080,Sillas,Silla tipo puff,Funcional,408564,310152,4,Invierno,Tienda_fisica,Suburbana,False,Si
+2023-11-12,12,11,2023,09:51:10,MBL-01459,Otros_Muebles,Baul decorativo,Funcional,588215,306018,8,Invierno,En_linea,Suburbana,False,Si
+2023-11-12,12,11,2023,18:57:59,MBL-01727,Salas_Sofas,Sofa en L pequeno,Funcional,1116960,721477,4,Invierno,En_linea,Urbana,True,Si
+2023-11-12,12,11,2023,12:17:31,MBL-00383,Comedores_Mesas,Mesa auxiliar pequena,Funcional,1332097,776387,,Invierno,Tienda_fisica,Rural,True,No
+2023-11-13,13,11,2023,09:28:22,MBL-01639,Comedores_Mesas,Mesa de comedor 6 puestos,Funcional,1986470,1521681,,Otono,Tienda_fisica,Suburbana,True,No
+2023-11-14,14,11,2023,13:05:45,MBL-00856,Comedores_Mesas,Mesa de comedor en vidrio,Funcional,543238,288345,4,Invierno,Tienda_fisica,Urbana,False,Si
+2023-11-15,15,11,2023,15:51:06,MBL-00703,Salas_Sofas,Sofa 3 puestos moderno,Moderno,805888,465437,6,Primavera,Tienda_fisica,Rural,True,Si
+2023-11-15,15,11,2023,08:56:36,MBL-02191,Otros_Muebles,Mueble para TV,Funcional,668516,432968,9,Primavera,En_linea,Rural,False,Si
+2023-11-27,27,11,2023,09:23:32,MBL-00795,Sillas,Silla de comedor moderna,Moderno,232598,206367,9,Verano,Tienda_fisica,Rural,False,Si
+2023-12-01,1,12,2023,17:54:19,MBL-01771,Salas_Sofas,Sofa reclinable manual,Funcional,1027004,780016,8,Invierno,En_linea,Rural,False,Si
+2023-12-01,1,12,2023,07:32:06,MBL-01134,Otros_Muebles,Tocador,Funcional,596330,381942,3,Primavera,En_linea,Suburbana,True,Si
+2023-12-02,2,12,2023,12:17:04,MBL-00740,Otros_Muebles,Comoda de habitacion,Funcional,878500,634937,1,Otono,En_linea,Urbana,False,Si
+2023-12-02,2,12,2023,07:20:45,MBL-00394,Comedores_Mesas,Mesa rectangular moderna,Moderno,1597543,1217105,5,Verano,Tienda_fisica,Rural,False,Si
+2023-12-02,2,12,2023,20:34:28,MBL-01000,Comedores_Mesas,Mesa de comedor en madera,Rustico,1002810,797205,,Otono,En_linea,Rural,True,No
+2023-12-02,2,12,2023,09:21:42,MBL-02072,Salas_Sofas,Sofa con chaise longue,Funcional,1134895,873820,,Invierno,En_linea,Urbana,False,No
+2023-12-04,4,12,2023,17:44:38,MBL-00525,Salas_Sofas,Sofa 3 puestos moderno,Moderno,1708992,893178,7,Invierno,En_linea,Suburbana,False,Si
+2023-12-04,4,12,2023,12:43:06,MBL-02464,Otros_Muebles,Zapatero,Funcional,1224879,979222,2,Otono,En_linea,Urbana,False,Si
+2023-12-04,4,12,2023,18:46:21,MBL-01011,Sillas,Silla tipo bar alta,Funcional,598177,379311,8,Otono,En_linea,Urbana,True,Si
+2023-12-05,5,12,2023,07:09:53,MBL-00561,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,1467344,908163,1,Otono,En_linea,Rural,True,Si
+2023-12-05,5,12,2023,19:27:34,MBL-01139,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,1065056,656697,8,Primavera,En_linea,Rural,False,Si
+2023-12-06,6,12,2023,15:58:13,MBL-01272,Salas_Sofas,Sofa modular 3 piezas,Funcional,1748220,1505157,,Invierno,Tienda_fisica,Suburbana,False,No
+2023-12-06,6,12,2023,11:20:09,MBL-00365,Sillas,Silla tipo bar alta,Funcional,1894637,1278208,2,Otono,En_linea,Urbana,True,Si
+2023-12-06,6,12,2023,08:09:43,MBL-01205,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,1079558,948785,,Otono,Tienda_fisica,Rural,False,No
+2023-12-08,8,12,2023,09:03:58,MBL-00418,Sillas,Silla tipo puff,Funcional,791596,664442,8,Verano,Tienda_fisica,Suburbana,True,Si
+2023-12-09,9,12,2023,07:42:28,MBL-01765,Sillas,Silla tapizada en tela,Funcional,470088,359089,,Invierno,Tienda_fisica,Urbana,True,No
+2023-12-09,9,12,2023,08:11:26,MBL-01830,Otros_Muebles,Armario pequeno,Funcional,727080,600389,2,Otono,Tienda_fisica,Urbana,True,Si
+2023-12-09,9,12,2023,15:26:24,MBL-00599,Otros_Muebles,Baul decorativo,Funcional,546120,274878,9,Verano,Tienda_fisica,Rural,False,Si
+2023-12-09,9,12,2023,20:00:24,MBL-01359,Salas_Sofas,Sofa tapizado en tela,Funcional,698290,461767,,Invierno,En_linea,Rural,False,No
+2023-12-10,10,12,2023,16:41:13,MBL-01357,Sillas,Silla ergonomica,Moderno,1821263,1169008,5,Primavera,Tienda_fisica,Urbana,True,Si
+2023-12-10,10,12,2023,13:35:47,MBL-00863,Comedores_Mesas,Mesa auxiliar pequena,Funcional,1143902,888748,3,Otono,Tienda_fisica,Rural,True,Si
+2023-12-10,10,12,2023,18:57:31,MBL-00966,Comedores_Mesas,Mesa redonda comedor,Funcional,840211,657092,7,Invierno,Tienda_fisica,Urbana,True,Si
+2023-12-11,11,12,2023,16:13:07,MBL-00286,Comedores_Mesas,Mesa de comedor en vidrio,Funcional,264696,157968,,Primavera,Tienda_fisica,Suburbana,False,No
+2023-12-11,11,12,2023,20:59:44,MBL-00076,Comedores_Mesas,Mesa de comedor en madera,Rustico,1512213,1143521,,Verano,En_linea,Rural,True,No
+2023-12-11,11,12,2023,10:22:37,MBL-02358,Salas_Sofas,Sofa cama sencillo,Funcional,319599,279721,1,Primavera,En_linea,Urbana,True,Si
+2023-12-12,12,12,2023,20:19:48,MBL-00600,Otros_Muebles,Escritorio sencillo,Funcional,273564,184227,,Otono,Tienda_fisica,Suburbana,False,No
+2023-12-12,12,12,2023,16:44:38,MBL-00186,Comedores_Mesas,Mesa rectangular moderna,Moderno,1387971,704716,3,Invierno,En_linea,Suburbana,True,Si
+2023-12-12,12,12,2023,11:15:34,MBL-02330,Otros_Muebles,Armario pequeno,Funcional,292044,204821,3,Otono,Tienda_fisica,Rural,False,Si
+2023-12-13,13,12,2023,19:11:20,MBL-02276,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,1281172,1064666,,Primavera,En_linea,Rural,False,No
+2023-12-14,14,12,2023,12:41:55,MBL-00765,Otros_Muebles,Baul decorativo,Funcional,260358,212740,,Primavera,En_linea,Urbana,True,No
+2023-12-14,14,12,2023,19:02:30,MBL-02334,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,1435862,807398,,Verano,Tienda_fisica,Suburbana,False,No
+2023-12-14,14,12,2023,10:05:34,MBL-01460,Comedores_Mesas,Mesa de comedor en madera,Rustico,1385994,714836,1,Verano,En_linea,Rural,False,Si
+2023-12-14,14,12,2023,12:39:34,MBL-00189,Sillas,Poltrona moderna,Moderno,1153371,804068,3,Verano,En_linea,Urbana,True,Si
+2023-12-15,15,12,2023,08:54:03,MBL-01729,Sillas,Silla de comedor moderna,Moderno,1665146,1143077,6,Verano,Tienda_fisica,Rural,False,Si
+2023-12-17,17,12,2023,13:13:51,MBL-01837,Otros_Muebles,Mueble para TV,Funcional,430572,318531,7,Verano,Tienda_fisica,Urbana,True,Si
+2023-12-17,17,12,2023,14:46:08,MBL-01381,Sillas,Silla plastica moderna,Moderno,494343,346520,,Otono,Tienda_fisica,Rural,True,No
+2023-12-18,18,12,2023,09:55:15,MBL-01926,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,367383,241466,5,Otono,En_linea,Rural,False,Si
+2023-12-19,19,12,2023,13:02:54,MBL-00879,Otros_Muebles,Zapatero,Funcional,248773,133182,7,Verano,Tienda_fisica,Rural,False,Si
+2023-12-23,23,12,2023,13:37:09,MBL-01827,Salas_Sofas,Sofa cama sencillo,Funcional,275512,140188,,Verano,En_linea,Suburbana,False,No
+2023-12-30,30,12,2023,13:11:53,MBL-01951,Comedores_Mesas,Mesa de noche,Funcional,359481,240135,,Invierno,En_linea,Suburbana,True,No
+2024-01-01,1,1,2024,07:06:57,MBL-00412,Comedores_Mesas,Mesa rectangular moderna,Moderno,1910112,956182,8,Invierno,En_linea,Suburbana,True,Si
+2024-01-01,1,1,2024,14:55:10,MBL-02218,Comedores_Mesas,Mesa de centro,Funcional,706738,634858,,Otono,Tienda_fisica,Urbana,True,No
+2024-01-01,1,1,2024,19:13:14,MBL-01839,Otros_Muebles,Tocador,Funcional,1870551,1222005,7,Primavera,Tienda_fisica,Rural,False,Si
+2024-01-03,3,1,2024,14:33:28,MBL-00640,Comedores_Mesas,Mesa de centro,Funcional,879111,463629,,Verano,En_linea,Urbana,True,No
+2024-01-03,3,1,2024,20:08:33,MBL-02487,Otros_Muebles,Tocador,Funcional,1070133,846739,5,Verano,Tienda_fisica,Suburbana,True,Si
+2024-01-03,3,1,2024,19:34:27,MBL-00974,Sillas,Silla capitone clasica,Clasico,586893,457692,,Verano,Tienda_fisica,Suburbana,False,No
+2024-01-04,4,1,2024,18:27:12,MBL-02494,Otros_Muebles,Baul decorativo,Funcional,895773,680237,9,Verano,Tienda_fisica,Rural,False,Si
+2024-01-05,5,1,2024,12:27:47,MBL-02435,Comedores_Mesas,Mesa extensible,Funcional,1930044,1342576,,Otono,En_linea,Suburbana,False,No
+2024-01-05,5,1,2024,07:25:01,MBL-00416,Salas_Sofas,Sofa 2 puestos compacto,Funcional,1007202,770730,4,Verano,Tienda_fisica,Rural,False,Si
+2024-01-05,5,1,2024,16:37:14,MBL-01112,Salas_Sofas,Sofa con chaise longue,Funcional,603993,336545,2,Primavera,En_linea,Rural,False,Si
+2024-01-05,5,1,2024,16:53:03,MBL-00962,Comedores_Mesas,Mesa de comedor en vidrio,Funcional,1285674,723169,,Invierno,En_linea,Suburbana,False,No
+2024-01-06,6,1,2024,07:12:26,MBL-00613,Comedores_Mesas,Mesa de noche,Funcional,1330221,1045049,7,Verano,En_linea,Rural,True,Si
+2024-01-08,8,1,2024,15:22:42,MBL-00684,Comedores_Mesas,Mesa de comedor en vidrio,Funcional,1403558,842111,1,Primavera,Tienda_fisica,Urbana,False,Si
+2024-01-08,8,1,2024,17:35:07,MBL-02440,Otros_Muebles,Tocador,Funcional,477461,393773,1,Verano,En_linea,Suburbana,True,Si
+2024-01-09,9,1,2024,15:07:43,MBL-01012,Comedores_Mesas,Mesa rectangular moderna,Moderno,1977802,1041919,7,Invierno,En_linea,Suburbana,False,Si
+2024-01-09,9,1,2024,14:10:03,MBL-00366,Otros_Muebles,Comoda de habitacion,Funcional,894985,655161,7,Verano,Tienda_fisica,Urbana,True,Si
+2024-01-10,10,1,2024,17:14:20,MBL-01674,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,1650666,1176510,8,Invierno,En_linea,Urbana,False,Si
+2024-01-12,12,1,2024,10:53:31,MBL-01015,Salas_Sofas,Sofa en L pequeno,Funcional,1470035,1236328,1,Invierno,En_linea,Suburbana,True,Si
+2024-01-12,12,1,2024,13:41:02,MBL-02342,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,327814,288952,,Primavera,Tienda_fisica,Rural,False,No
+2024-01-12,12,1,2024,07:32:56,MBL-01640,Sillas,Poltrona moderna,Moderno,1868602,1350310,8,Verano,Tienda_fisica,Suburbana,False,Si
+2024-01-12,12,1,2024,20:20:08,MBL-00817,Comedores_Mesas,Mesa de centro,Funcional,1264296,876910,9,Invierno,Tienda_fisica,Urbana,True,Si
+2024-01-13,13,1,2024,19:22:39,MBL-00988,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,982689,511780,,Primavera,Tienda_fisica,Rural,False,No
+2024-01-13,13,1,2024,14:26:23,MBL-00406,Salas_Sofas,Sofa clasico de madera,Rustico,1811942,945569,2,Invierno,En_linea,Rural,False,Si
+2024-01-13,13,1,2024,17:15:58,MBL-01001,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,533239,327733,,Primavera,En_linea,Urbana,False,No
+2024-01-15,15,1,2024,18:11:59,MBL-00232,Sillas,Silla plastica moderna,Moderno,1104747,761749,,Verano,En_linea,Urbana,True,No
+2024-01-16,16,1,2024,07:23:48,MBL-00172,Otros_Muebles,Zapatero,Funcional,229858,151259,9,Primavera,Tienda_fisica,Rural,True,Si
+2024-01-16,16,1,2024,11:40:07,MBL-00957,Sillas,Silla tipo puff,Funcional,1134052,793999,7,Invierno,Tienda_fisica,Suburbana,True,Si
+2024-01-16,16,1,2024,15:28:44,MBL-00327,Salas_Sofas,Sofa minimalista,Moderno,1197837,948142,3,Primavera,Tienda_fisica,Urbana,False,Si
+2024-01-16,16,1,2024,08:37:31,MBL-00525,Salas_Sofas,Sofa 3 puestos moderno,Moderno,1708992,893178,7,Invierno,En_linea,Suburbana,False,Si
+2024-01-17,17,1,2024,14:36:59,MBL-01577,Sillas,Silla tipo puff,Funcional,242549,162902,,Primavera,Tienda_fisica,Rural,False,No
+2024-01-19,19,1,2024,17:17:36,MBL-01820,Comedores_Mesas,Mesa rectangular moderna,Moderno,887491,627024,7,Otono,En_linea,Suburbana,True,Si
+2024-01-23,23,1,2024,17:09:30,MBL-00033,Comedores_Mesas,Mesa de comedor en madera,Rustico,317093,195915,,Otono,En_linea,Rural,True,No
+2024-01-25,25,1,2024,15:33:59,MBL-01048,Sillas,Silla tipo puff,Funcional,243921,169236,6,Otono,Tienda_fisica,Suburbana,False,Si
+2024-02-01,1,2,2024,12:27:36,MBL-02197,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,1028645,722323,,Primavera,Tienda_fisica,Urbana,True,No
+2024-02-02,2,2,2024,12:38:10,MBL-01693,Otros_Muebles,Estanteria moderna,Moderno,917593,642300,9,Invierno,Tienda_fisica,Urbana,False,Si
+2024-02-04,4,2,2024,17:47:33,MBL-00545,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,1312631,1043744,8,Invierno,En_linea,Suburbana,True,Si
+2024-02-04,4,2,2024,11:45:30,MBL-02160,Otros_Muebles,Mueble para TV,Funcional,1547887,1219973,,Primavera,Tienda_fisica,Suburbana,True,No
+2024-02-04,4,2,2024,20:39:06,MBL-01225,Comedores_Mesas,Mesa de comedor 6 puestos,Funcional,955509,620129,8,Otono,Tienda_fisica,Urbana,False,Si
+2024-02-05,5,2,2024,14:40:42,MBL-02289,Salas_Sofas,Sofa 2 puestos compacto,Funcional,1067674,744364,2,Primavera,Tienda_fisica,Urbana,True,Si
+2024-02-06,6,2,2024,08:21:06,MBL-01177,Comedores_Mesas,Mesa de comedor en vidrio,Funcional,1603722,913157,,Invierno,Tienda_fisica,Suburbana,False,No
+2024-02-06,6,2,2024,13:08:22,MBL-01792,Salas_Sofas,Sofa en L pequeno,Funcional,1527381,812127,,Invierno,En_linea,Urbana,False,No
+2024-02-06,6,2,2024,14:05:49,MBL-00238,Comedores_Mesas,Mesa auxiliar pequena,Funcional,243769,174975,2,Verano,Tienda_fisica,Rural,False,Si
+2024-02-07,7,2,2024,20:55:39,MBL-01869,Comedores_Mesas,Mesa redonda comedor,Funcional,437112,247120,,Primavera,En_linea,Suburbana,False,No
+2024-02-07,7,2,2024,10:54:15,MBL-01480,Comedores_Mesas,Mesa de comedor en vidrio,Funcional,984050,659755,,Invierno,En_linea,Suburbana,True,No
+2024-02-07,7,2,2024,14:08:06,MBL-02041,Otros_Muebles,Estanteria moderna,Moderno,1731109,984537,8,Invierno,En_linea,Rural,False,Si
+2024-02-08,8,2,2024,11:59:19,MBL-01792,Salas_Sofas,Sofa en L pequeno,Funcional,1527381,812127,,Invierno,En_linea,Urbana,True,No
+2024-02-08,8,2,2024,17:21:07,MBL-01222,Salas_Sofas,Sofa 2 puestos compacto,Funcional,471904,393487,,Otono,En_linea,Rural,False,No
+2024-02-08,8,2,2024,16:38:51,MBL-01717,Sillas,Silla industrial metal-madera,Moderno,304005,157059,4,Primavera,Tienda_fisica,Urbana,False,Si
+2024-02-08,8,2,2024,12:46:56,MBL-02376,Sillas,Silla tapizada en tela,Funcional,695686,526716,,Verano,Tienda_fisica,Urbana,True,No
+2024-02-09,9,2,2024,15:36:05,MBL-00247,Comedores_Mesas,Mesa rectangular moderna,Moderno,970731,709915,,Otono,En_linea,Urbana,True,No
+2024-02-09,9,2,2024,19:48:01,MBL-01451,Sillas,Silla tipo puff,Funcional,1094915,557840,5,Otono,Tienda_fisica,Suburbana,True,Si
+2024-02-09,9,2,2024,12:30:14,MBL-02163,Comedores_Mesas,Mesa de comedor en vidrio,Funcional,834275,570944,7,Primavera,Tienda_fisica,Suburbana,True,Si
+2024-02-09,9,2,2024,14:02:50,MBL-00937,Comedores_Mesas,Mesa de noche,Funcional,233103,137892,5,Invierno,En_linea,Rural,True,Si
+2024-02-10,10,2,2024,16:26:06,MBL-01063,Salas_Sofas,Sofa 2 puestos compacto,Funcional,1582892,827523,7,Primavera,Tienda_fisica,Urbana,False,Si
+2024-02-10,10,2,2024,20:54:12,MBL-02328,Salas_Sofas,Sofa 2 puestos compacto,Funcional,202817,115003,4,Primavera,En_linea,Urbana,True,Si
+2024-02-10,10,2,2024,20:21:41,MBL-00446,Otros_Muebles,Escritorio sencillo,Funcional,1905047,1030643,1,Primavera,En_linea,Suburbana,True,Si
+2024-02-11,11,2,2024,10:44:22,MBL-00176,Sillas,Silla de comedor moderna,Moderno,513860,316005,,Verano,Tienda_fisica,Urbana,True,No
+2024-02-11,11,2,2024,09:08:31,MBL-00565,Sillas,Silla tipo bar alta,Funcional,831058,631107,8,Primavera,En_linea,Rural,False,Si
+2024-02-11,11,2,2024,20:15:20,MBL-02106,Otros_Muebles,Escritorio sencillo,Funcional,770171,661421,,Primavera,Tienda_fisica,Suburbana,False,No
+2024-02-11,11,2,2024,20:59:53,MBL-00741,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,1032824,688181,,Otono,En_linea,Rural,True,No
+2024-02-12,12,2,2024,08:46:42,MBL-01805,Comedores_Mesas,Mesa rectangular moderna,Moderno,829466,689598,7,Primavera,Tienda_fisica,Urbana,True,Si
+2024-02-12,12,2,2024,07:41:08,MBL-01153,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,1455449,1209509,,Otono,En_linea,Urbana,False,No
+2024-02-12,12,2,2024,16:09:19,MBL-00672,Comedores_Mesas,Mesa rectangular moderna,Moderno,1814178,1095935,8,Verano,Tienda_fisica,Rural,True,Si
+2024-02-13,13,2,2024,19:28:08,MBL-01476,Comedores_Mesas,Mesa redonda comedor,Funcional,1401668,1207814,8,Invierno,Tienda_fisica,Rural,False,Si
+2024-02-13,13,2,2024,13:46:44,MBL-00440,Comedores_Mesas,Mesa rectangular moderna,Moderno,346428,179092,6,Otono,Tienda_fisica,Urbana,False,Si
+2024-02-14,14,2,2024,16:39:13,MBL-01083,Salas_Sofas,Sofa tipo escandinavo,Moderno,951645,613394,4,Primavera,Tienda_fisica,Rural,True,Si
+2024-02-14,14,2,2024,20:46:27,MBL-02029,Otros_Muebles,Zapatero,Funcional,661754,482319,2,Invierno,Tienda_fisica,Rural,True,Si
+2024-02-15,15,2,2024,18:15:32,MBL-01037,Comedores_Mesas,Mesa de comedor en madera,Rustico,811775,489164,9,Otono,En_linea,Urbana,True,Si
+2024-03-01,1,3,2024,09:07:29,MBL-00302,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,1156438,998191,,Primavera,En_linea,Rural,True,No
+2024-03-01,1,3,2024,16:22:20,MBL-00832,Otros_Muebles,Zapatero,Funcional,1014391,808370,7,Invierno,Tienda_fisica,Urbana,False,Si
+2024-03-01,1,3,2024,14:53:11,MBL-02352,Comedores_Mesas,Mesa auxiliar pequena,Funcional,1843917,1203426,4,Primavera,En_linea,Urbana,False,Si
+2024-03-01,1,3,2024,09:58:36,MBL-01731,Comedores_Mesas,Mesa de noche,Funcional,751257,586502,7,Otono,En_linea,Suburbana,False,Si
+2024-03-02,2,3,2024,14:45:41,MBL-01669,Salas_Sofas,Sofa 3 puestos moderno,Moderno,409460,256308,,Primavera,En_linea,Urbana,True,No
+2024-03-02,2,3,2024,07:58:10,MBL-00435,Otros_Muebles,Mueble para TV,Funcional,351392,275396,4,Otono,En_linea,Suburbana,False,Si
+2024-03-03,3,3,2024,10:58:21,MBL-01349,Comedores_Mesas,Mesa de comedor en vidrio,Funcional,1977769,1554331,1,Verano,En_linea,Rural,True,Si
+2024-03-03,3,3,2024,16:53:10,MBL-02244,Comedores_Mesas,Mesa de comedor 6 puestos,Funcional,1991788,1788092,6,Invierno,En_linea,Urbana,False,Si
+2024-03-03,3,3,2024,20:33:32,MBL-01748,Comedores_Mesas,Mesa redonda comedor,Funcional,667664,365999,1,Verano,Tienda_fisica,Suburbana,False,Si
+2024-03-03,3,3,2024,16:50:05,MBL-01492,Otros_Muebles,Banco de madera,Rustico,871853,509555,9,Otono,En_linea,Suburbana,False,Si
+2024-03-04,4,3,2024,20:40:06,MBL-00336,Sillas,Silla giratoria,Funcional,273312,237183,7,Otono,En_linea,Suburbana,False,Si
+2024-03-04,4,3,2024,15:11:09,MBL-01012,Comedores_Mesas,Mesa rectangular moderna,Moderno,1977802,1041919,,Invierno,En_linea,Suburbana,False,No
+2024-03-04,4,3,2024,20:58:07,MBL-00669,Otros_Muebles,Estanteria moderna,Moderno,535821,431752,,Invierno,Tienda_fisica,Urbana,True,No
+2024-03-04,4,3,2024,13:29:43,MBL-00268,Otros_Muebles,Biblioteca de madera,Rustico,1464471,873934,9,Verano,Tienda_fisica,Rural,True,Si
+2024-03-05,5,3,2024,17:29:38,MBL-02441,Comedores_Mesas,Mesa de noche,Funcional,1196681,761974,,Otono,Tienda_fisica,Rural,True,No
+2024-03-05,5,3,2024,18:33:04,MBL-00537,Sillas,Silla ergonomica,Moderno,1729365,1163530,,Otono,Tienda_fisica,Urbana,True,No
+2024-03-06,6,3,2024,12:50:36,MBL-00579,Comedores_Mesas,Mesa auxiliar pequena,Funcional,1085809,610150,3,Primavera,En_linea,Suburbana,True,Si
+2024-03-06,6,3,2024,13:31:25,MBL-00787,Sillas,Silla Luis XV tapizada,Clasico,1250105,818982,,Primavera,En_linea,Suburbana,True,No
+2024-03-06,6,3,2024,14:11:10,MBL-01768,Otros_Muebles,Mueble para TV,Funcional,1056833,554392,7,Otono,En_linea,Urbana,False,Si
+2024-03-06,6,3,2024,07:41:35,MBL-00635,Otros_Muebles,Mueble para TV,Funcional,392910,227932,5,Primavera,Tienda_fisica,Urbana,False,Si
+2024-03-07,7,3,2024,20:25:12,MBL-02262,Comedores_Mesas,Mesa de noche,Funcional,1283462,1148389,8,Verano,En_linea,Rural,False,Si
+2024-03-07,7,3,2024,20:58:10,MBL-01268,Comedores_Mesas,Mesa de noche,Funcional,1063890,716570,6,Verano,En_linea,Rural,True,Si
+2024-03-07,7,3,2024,18:34:27,MBL-02348,Sillas,Silla Luis XV tapizada,Clasico,851456,473818,5,Invierno,Tienda_fisica,Urbana,True,Si
+2024-03-07,7,3,2024,18:20:16,MBL-01147,Salas_Sofas,Sofa en cuero sintetico,Funcional,1635367,1136426,8,Invierno,En_linea,Suburbana,False,Si
+2024-03-08,8,3,2024,10:08:40,MBL-01536,Sillas,Silla ergonomica,Moderno,419395,375513,5,Invierno,Tienda_fisica,Urbana,False,Si
+2024-03-08,8,3,2024,11:04:41,MBL-01688,Comedores_Mesas,Mesa redonda comedor,Funcional,1076711,787504,7,Primavera,En_linea,Rural,False,Si
+2024-03-08,8,3,2024,09:21:49,MBL-02318,Salas_Sofas,Sofa en cuero sintetico,Funcional,910237,753540,,Invierno,Tienda_fisica,Urbana,False,No
+2024-03-08,8,3,2024,19:19:25,MBL-00406,Salas_Sofas,Sofa clasico de madera,Rustico,1811942,945569,2,Invierno,En_linea,Rural,True,Si
+2024-03-10,10,3,2024,09:12:46,MBL-01970,Salas_Sofas,Sofa cama sencillo,Funcional,247154,210536,,Invierno,Tienda_fisica,Rural,False,No
+2024-03-13,13,3,2024,16:32:23,MBL-02120,Otros_Muebles,Estanteria moderna,Moderno,1788349,1508436,,Verano,En_linea,Rural,True,No
+2024-03-14,14,3,2024,11:36:33,MBL-00624,Salas_Sofas,Sofa con chaise longue,Funcional,1072141,732890,6,Primavera,Tienda_fisica,Suburbana,False,Si
+2024-03-14,14,3,2024,17:35:38,MBL-00210,Comedores_Mesas,Mesa redonda comedor,Funcional,489454,302152,,Primavera,Tienda_fisica,Urbana,False,No
+2024-03-15,15,3,2024,14:16:10,MBL-01835,Comedores_Mesas,Mesa de comedor 6 puestos,Funcional,1661186,1083725,1,Otono,En_linea,Suburbana,False,Si
+2024-03-17,17,3,2024,09:55:01,MBL-01022,Sillas,Poltrona moderna,Moderno,735228,505574,1,Otono,Tienda_fisica,Rural,False,Si
+2024-03-19,19,3,2024,14:18:15,MBL-01195,Salas_Sofas,Sofa clasico de madera,Rustico,282336,180140,4,Verano,En_linea,Rural,False,Si
+2024-03-19,19,3,2024,10:21:00,MBL-00011,Salas_Sofas,Sofa modular 3 piezas,Funcional,237052,124448,,Primavera,En_linea,Urbana,False,No
+2024-03-19,19,3,2024,13:11:50,MBL-00440,Comedores_Mesas,Mesa rectangular moderna,Moderno,346428,179092,6,Otono,Tienda_fisica,Urbana,False,Si
+2024-03-24,24,3,2024,17:19:08,MBL-01999,Comedores_Mesas,Mesa auxiliar pequena,Funcional,302698,182991,6,Invierno,En_linea,Rural,True,Si
+2024-04-01,1,4,2024,17:17:55,MBL-00242,Comedores_Mesas,Mesa auxiliar pequena,Funcional,1917071,1131365,3,Verano,Tienda_fisica,Urbana,True,Si
+2024-04-01,1,4,2024,12:29:43,MBL-02425,Otros_Muebles,Banco de madera,Rustico,720641,374620,3,Invierno,En_linea,Rural,True,Si
+2024-04-02,2,4,2024,13:19:42,MBL-00932,Comedores_Mesas,Mesa de comedor en madera,Rustico,1702874,1526238,,Otono,En_linea,Suburbana,False,No
+2024-04-02,2,4,2024,09:50:48,MBL-02193,Comedores_Mesas,Mesa extensible,Funcional,1407318,897358,4,Invierno,En_linea,Suburbana,False,Si
+2024-04-02,2,4,2024,19:46:00,MBL-00333,Sillas,Silla tipo lounge,Moderno,225908,123662,,Primavera,Tienda_fisica,Suburbana,False,No
+2024-04-04,4,4,2024,19:11:31,MBL-01463,Comedores_Mesas,Mesa de comedor 6 puestos,Funcional,391867,200425,,Primavera,En_linea,Suburbana,True,No
+2024-04-04,4,4,2024,16:44:11,MBL-01864,Comedores_Mesas,Mesa redonda comedor,Funcional,1181048,837789,3,Invierno,Tienda_fisica,Rural,True,Si
+2024-04-04,4,4,2024,13:10:43,MBL-01684,Salas_Sofas,Sofa en L pequeno,Funcional,1680465,1052132,,Primavera,En_linea,Urbana,False,No
+2024-04-04,4,4,2024,11:30:02,MBL-00714,Sillas,Silla vintage respaldo ovalado,Clasico,941314,731947,,Invierno,En_linea,Urbana,True,No
+2024-04-05,5,4,2024,10:27:10,MBL-01928,Otros_Muebles,Escritorio sencillo,Funcional,1065751,574212,3,Verano,Tienda_fisica,Urbana,True,Si
+2024-04-05,5,4,2024,14:35:37,MBL-00754,Sillas,Silla ergonomica,Moderno,802830,439053,,Verano,En_linea,Rural,True,No
+2024-04-05,5,4,2024,11:51:51,MBL-00881,Comedores_Mesas,Mesa de comedor en vidrio,Funcional,615935,398718,2,Invierno,En_linea,Rural,True,Si
+2024-04-09,9,4,2024,11:22:25,MBL-00168,Comedores_Mesas,Mesa auxiliar pequena,Funcional,535733,407509,1,Invierno,Tienda_fisica,Urbana,True,Si
+2024-04-09,9,4,2024,15:25:40,MBL-02092,Otros_Muebles,Banco de madera,Rustico,1936058,1128194,3,Invierno,Tienda_fisica,Suburbana,True,Si
+2024-04-09,9,4,2024,15:55:57,MBL-01388,Sillas,Silla escandinava,Moderno,435573,328494,,Verano,Tienda_fisica,Rural,False,No
+2024-04-11,11,4,2024,11:55:57,MBL-01029,Comedores_Mesas,Mesa extensible,Funcional,774381,686957,8,Primavera,En_linea,Urbana,False,Si
+2024-04-12,12,4,2024,08:21:48,MBL-00407,Otros_Muebles,Estanteria moderna,Moderno,900563,800809,4,Otono,En_linea,Urbana,False,Si
+2024-04-12,12,4,2024,16:03:28,MBL-01056,Otros_Muebles,Escritorio sencillo,Funcional,831281,623128,9,Verano,Tienda_fisica,Rural,True,Si
+2024-04-13,13,4,2024,20:18:51,MBL-01930,Salas_Sofas,Sofa con chaise longue,Funcional,316736,259409,,Otono,Tienda_fisica,Rural,True,No
+2024-04-13,13,4,2024,13:51:32,MBL-01684,Salas_Sofas,Sofa en L pequeno,Funcional,1680465,1052132,2,Primavera,En_linea,Urbana,False,Si
+2024-04-14,14,4,2024,13:28:20,MBL-01667,Comedores_Mesas,Mesa auxiliar pequena,Funcional,575319,342959,1,Otono,En_linea,Suburbana,False,Si
+2024-04-16,16,4,2024,18:24:38,MBL-00774,Comedores_Mesas,Mesa auxiliar pequena,Funcional,915117,653634,9,Invierno,Tienda_fisica,Suburbana,True,Si
+2024-04-17,17,4,2024,12:16:56,MBL-00665,Comedores_Mesas,Mesa de comedor en madera,Rustico,383208,200215,,Invierno,Tienda_fisica,Suburbana,False,No
+2024-04-17,17,4,2024,19:53:27,MBL-02249,Salas_Sofas,Sofa modular 3 piezas,Funcional,1278161,839400,,Verano,En_linea,Suburbana,True,No
+2024-04-17,17,4,2024,13:55:14,MBL-00637,Salas_Sofas,Sofa tapizado en tela,Funcional,1158711,923670,,Invierno,Tienda_fisica,Suburbana,False,No
+2024-04-17,17,4,2024,15:24:40,MBL-00441,Comedores_Mesas,Mesa auxiliar pequena,Funcional,352708,213787,,Invierno,En_linea,Suburbana,True,No
+2024-04-18,18,4,2024,11:24:07,MBL-02402,Comedores_Mesas,Mesa auxiliar pequena,Funcional,329081,228232,6,Otono,Tienda_fisica,Suburbana,False,Si
+2024-04-18,18,4,2024,12:20:18,MBL-01223,Comedores_Mesas,Mesa de centro,Funcional,978203,855139,7,Invierno,En_linea,Suburbana,False,Si
+2024-04-18,18,4,2024,13:17:39,MBL-02011,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,260504,148426,4,Invierno,En_linea,Rural,True,Si
+2024-04-21,21,4,2024,07:32:01,MBL-01848,Salas_Sofas,Sofa reclinable doble,Funcional,555447,400963,2,Verano,En_linea,Rural,True,Si
+2024-05-01,1,5,2024,17:07:28,MBL-00621,Sillas,Silla tipo puff,Funcional,532138,323711,2,Otono,Tienda_fisica,Urbana,True,Si
+2024-05-01,1,5,2024,17:14:03,MBL-00468,Otros_Muebles,Baul decorativo,Funcional,1763478,1278221,,Primavera,En_linea,Suburbana,False,No
+2024-05-03,3,5,2024,08:07:41,MBL-01185,Comedores_Mesas,Mesa de comedor 6 puestos,Funcional,384518,296447,5,Otono,Tienda_fisica,Rural,False,Si
+2024-05-03,3,5,2024,15:39:03,MBL-02257,Otros_Muebles,Banco de madera,Rustico,1131403,570187,1,Invierno,En_linea,Rural,True,Si
+2024-05-03,3,5,2024,16:59:12,MBL-00960,Comedores_Mesas,Mesa redonda comedor,Funcional,1528461,1160798,9,Invierno,En_linea,Suburbana,True,Si
+2024-05-04,4,5,2024,19:19:44,MBL-00277,Comedores_Mesas,Mesa de comedor en madera,Rustico,1636931,847210,,Otono,Tienda_fisica,Urbana,True,No
+2024-05-04,4,5,2024,19:16:23,MBL-00940,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,1237730,1078874,,Primavera,En_linea,Rural,False,No
+2024-05-04,4,5,2024,12:50:22,MBL-01936,Otros_Muebles,Mueble para TV,Funcional,1648980,1009572,,Invierno,Tienda_fisica,Urbana,False,No
+2024-05-05,5,5,2024,11:02:45,MBL-01493,Comedores_Mesas,Mesa rectangular moderna,Moderno,609085,487870,3,Primavera,En_linea,Rural,False,Si
+2024-05-06,6,5,2024,19:27:43,MBL-00054,Sillas,Silla tipo bar alta,Funcional,1810689,1591732,5,Primavera,En_linea,Suburbana,True,Si
+2024-05-07,7,5,2024,09:16:59,MBL-01472,Sillas,Silla tapizada en cuero sintetico,Funcional,1529209,1097482,,Verano,En_linea,Suburbana,False,No
+2024-05-08,8,5,2024,13:54:45,MBL-01043,Sillas,Silla tipo bar alta,Funcional,773755,432350,1,Invierno,Tienda_fisica,Suburbana,False,Si
+2024-05-08,8,5,2024,15:38:08,MBL-00531,Comedores_Mesas,Mesa rectangular moderna,Moderno,1663222,963998,6,Primavera,En_linea,Suburbana,False,Si
+2024-05-09,9,5,2024,13:00:11,MBL-02149,Otros_Muebles,Tocador,Funcional,1089582,925292,4,Primavera,En_linea,Urbana,False,Si
+2024-05-09,9,5,2024,18:41:30,MBL-01702,Otros_Muebles,Baul decorativo,Funcional,978496,566058,8,Verano,En_linea,Suburbana,True,Si
+2024-05-09,9,5,2024,10:45:07,MBL-02304,Sillas,Silla ergonomica,Moderno,728280,419527,7,Verano,Tienda_fisica,Rural,True,Si
+2024-05-09,9,5,2024,13:16:56,MBL-01633,Salas_Sofas,Sofa reclinable doble,Funcional,1396841,1068212,,Verano,Tienda_fisica,Urbana,True,No
+2024-05-10,10,5,2024,14:05:44,MBL-01163,Sillas,Silla Luis XV tapizada,Clasico,803214,417749,2,Verano,Tienda_fisica,Urbana,False,Si
+2024-05-11,11,5,2024,15:57:28,MBL-02257,Otros_Muebles,Banco de madera,Rustico,1131403,570187,,Invierno,En_linea,Rural,False,No
+2024-05-11,11,5,2024,13:45:22,MBL-02473,Sillas,Silla tipo lounge,Moderno,1837018,1304319,2,Primavera,En_linea,Suburbana,False,Si
+2024-05-12,12,5,2024,10:25:46,MBL-00410,Otros_Muebles,Baul decorativo,Funcional,364316,226450,7,Otono,En_linea,Suburbana,True,Si
+2024-05-13,13,5,2024,13:26:47,MBL-00924,Otros_Muebles,Zapatero,Funcional,1639739,845409,,Verano,Tienda_fisica,Suburbana,True,No
+2024-05-14,14,5,2024,08:08:44,MBL-01593,Salas_Sofas,Sofa tipo escandinavo,Moderno,431110,298074,1,Invierno,En_linea,Suburbana,True,Si
+2024-05-14,14,5,2024,07:46:55,MBL-02317,Sillas,Silla tapizada en cuero sintetico,Funcional,694517,599841,5,Primavera,En_linea,Suburbana,False,Si
+2024-05-14,14,5,2024,11:18:59,MBL-01808,Comedores_Mesas,Mesa de comedor en vidrio,Funcional,533352,401101,5,Otono,Tienda_fisica,Rural,False,Si
+2024-05-15,15,5,2024,11:25:39,MBL-00107,Comedores_Mesas,Mesa de comedor en vidrio,Funcional,938689,486936,3,Primavera,Tienda_fisica,Suburbana,True,Si
+2024-05-15,15,5,2024,15:31:24,MBL-01474,Otros_Muebles,Armario pequeno,Funcional,927453,726915,9,Verano,En_linea,Rural,True,Si
+2024-05-18,18,5,2024,20:21:09,MBL-00512,Comedores_Mesas,Mesa auxiliar pequena,Funcional,952837,586046,6,Primavera,En_linea,Rural,False,Si
+2024-05-18,18,5,2024,20:29:22,MBL-02412,Otros_Muebles,Baul decorativo,Funcional,452995,326880,,Verano,Tienda_fisica,Rural,True,No
+2024-05-19,19,5,2024,12:19:56,MBL-02292,Sillas,Silla tipo lounge,Moderno,705230,621562,8,Primavera,Tienda_fisica,Urbana,False,Si
+2024-05-20,20,5,2024,10:43:05,MBL-02057,Comedores_Mesas,Mesa de noche,Funcional,1032132,789799,5,Invierno,En_linea,Rural,False,Si
+2024-05-25,25,5,2024,20:19:37,MBL-01050,Comedores_Mesas,Mesa de comedor 6 puestos,Funcional,238285,172843,,Verano,En_linea,Rural,False,No
+2024-05-31,31,5,2024,10:23:38,MBL-01484,Comedores_Mesas,Mesa de comedor 6 puestos,Funcional,210366,124206,,Primavera,Tienda_fisica,Rural,True,No
+2024-06-01,1,6,2024,17:36:12,MBL-00848,Otros_Muebles,Escritorio sencillo,Funcional,1994374,1158535,1,Otono,En_linea,Suburbana,False,Si
+2024-06-01,1,6,2024,20:48:17,MBL-00701,Comedores_Mesas,Mesa de comedor 6 puestos,Funcional,1158661,835798,9,Verano,Tienda_fisica,Rural,True,Si
+2024-06-02,2,6,2024,13:51:25,MBL-02409,Otros_Muebles,Comoda de habitacion,Funcional,1978465,1576097,2,Otono,En_linea,Rural,True,Si
+2024-06-02,2,6,2024,14:29:58,MBL-00430,Comedores_Mesas,Mesa auxiliar pequena,Funcional,410721,269958,4,Otono,En_linea,Suburbana,False,Si
+2024-06-03,3,6,2024,20:22:38,MBL-00721,Comedores_Mesas,Mesa redonda comedor,Funcional,1889013,1333593,1,Invierno,Tienda_fisica,Suburbana,False,Si
+2024-06-03,3,6,2024,16:18:37,MBL-01143,Sillas,Silla Luis XV tapizada,Clasico,1420429,976158,6,Primavera,En_linea,Rural,True,Si
+2024-06-03,3,6,2024,07:24:40,MBL-01513,Comedores_Mesas,Mesa rectangular moderna,Moderno,1919943,1495377,8,Otono,En_linea,Rural,True,Si
+2024-06-03,3,6,2024,10:23:42,MBL-00732,Salas_Sofas,Sofa 3 puestos moderno,Moderno,1666234,1238181,2,Invierno,En_linea,Urbana,True,Si
+2024-06-04,4,6,2024,09:59:33,MBL-01737,Otros_Muebles,Banco de madera,Rustico,1009612,527777,1,Otono,En_linea,Urbana,True,Si
+2024-06-05,5,6,2024,07:44:07,MBL-02160,Otros_Muebles,Mueble para TV,Funcional,1547887,1219973,,Primavera,Tienda_fisica,Suburbana,True,No
+2024-06-05,5,6,2024,08:05:31,MBL-00122,Comedores_Mesas,Mesa rectangular moderna,Moderno,1812964,1553255,9,Verano,Tienda_fisica,Rural,True,Si
+2024-06-06,6,6,2024,15:41:19,MBL-02222,Sillas,Silla plegable,Funcional,1173257,612315,,Primavera,Tienda_fisica,Rural,True,No
+2024-06-06,6,6,2024,13:37:03,MBL-02248,Otros_Muebles,Escritorio sencillo,Funcional,1696472,874673,2,Invierno,En_linea,Rural,False,Si
+2024-06-06,6,6,2024,09:02:33,MBL-01799,Comedores_Mesas,Mesa redonda comedor,Funcional,328262,220956,,Primavera,Tienda_fisica,Suburbana,False,No
+2024-06-06,6,6,2024,15:08:44,MBL-00803,Otros_Muebles,Banco de madera,Rustico,1237319,895353,4,Otono,Tienda_fisica,Urbana,True,Si
+2024-06-08,8,6,2024,19:33:33,MBL-01518,Comedores_Mesas,Mesa de noche,Funcional,1816455,1559020,6,Verano,Tienda_fisica,Suburbana,True,Si
+2024-06-08,8,6,2024,20:44:23,MBL-02085,Sillas,Silla tipo bar alta,Funcional,1169663,908433,9,Otono,Tienda_fisica,Urbana,False,Si
+2024-06-23,23,6,2024,10:43:07,MBL-02024,Otros_Muebles,Estanteria moderna,Moderno,294064,217248,,Verano,En_linea,Urbana,False,No
+2024-07-01,1,7,2024,11:14:40,MBL-01029,Comedores_Mesas,Mesa extensible,Funcional,774381,686957,,Primavera,En_linea,Urbana,True,No
+2024-07-01,1,7,2024,17:27:29,MBL-01385,Comedores_Mesas,Mesa de noche,Funcional,1382126,1180989,5,Otono,Tienda_fisica,Urbana,True,Si
+2024-07-02,2,7,2024,17:50:20,MBL-00498,Salas_Sofas,Sofa reclinable doble,Funcional,339922,212083,,Otono,Tienda_fisica,Urbana,True,No
+2024-07-02,2,7,2024,13:52:13,MBL-01030,Comedores_Mesas,Mesa de comedor en vidrio,Funcional,1692048,1143649,8,Invierno,En_linea,Suburbana,False,Si
+2024-07-02,2,7,2024,08:18:14,MBL-01799,Comedores_Mesas,Mesa redonda comedor,Funcional,328262,220956,,Primavera,Tienda_fisica,Suburbana,True,No
+2024-07-02,2,7,2024,08:57:08,MBL-00555,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,1777976,1356067,1,Verano,Tienda_fisica,Suburbana,False,Si
+2024-07-03,3,7,2024,09:14:06,MBL-01898,Comedores_Mesas,Mesa de comedor en madera,Rustico,538445,285847,1,Primavera,En_linea,Rural,False,Si
+2024-07-05,5,7,2024,08:16:03,MBL-00918,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,1907216,1452797,4,Invierno,En_linea,Suburbana,True,Si
+2024-07-05,5,7,2024,09:06:01,MBL-01977,Comedores_Mesas,Mesa de comedor en vidrio,Funcional,666734,444949,,Primavera,Tienda_fisica,Suburbana,True,No
+2024-07-05,5,7,2024,15:31:33,MBL-02190,Comedores_Mesas,Mesa de centro,Funcional,1396973,1243741,,Primavera,En_linea,Suburbana,False,No
+2024-07-06,6,7,2024,07:33:35,MBL-01197,Salas_Sofas,Sofa 2 puestos compacto,Funcional,1952280,1726981,1,Invierno,Tienda_fisica,Suburbana,True,Si
+2024-07-06,6,7,2024,15:11:54,MBL-01322,Comedores_Mesas,Mesa de comedor en vidrio,Funcional,487180,314243,7,Otono,Tienda_fisica,Urbana,True,Si
+2024-07-07,7,7,2024,09:11:15,MBL-01117,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,364676,263557,3,Invierno,Tienda_fisica,Urbana,True,Si
+2024-07-07,7,7,2024,20:22:56,MBL-01664,Salas_Sofas,Sofa 2 puestos compacto,Funcional,1094534,713627,7,Invierno,En_linea,Rural,False,Si
+2024-07-07,7,7,2024,20:59:46,MBL-00469,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,602473,529475,,Verano,En_linea,Suburbana,True,No
+2024-07-07,7,7,2024,12:59:56,MBL-00531,Comedores_Mesas,Mesa rectangular moderna,Moderno,1663222,963998,6,Primavera,En_linea,Suburbana,False,Si
+2024-07-08,8,7,2024,18:17:52,MBL-01682,Salas_Sofas,Sofa minimalista,Moderno,1956098,1504245,7,Invierno,Tienda_fisica,Urbana,True,Si
+2024-07-08,8,7,2024,14:54:23,MBL-00580,Otros_Muebles,Comoda de habitacion,Funcional,664840,583659,6,Primavera,En_linea,Rural,True,Si
+2024-07-09,9,7,2024,08:18:02,MBL-00574,Comedores_Mesas,Mesa extensible,Funcional,1319756,802990,,Otono,En_linea,Suburbana,False,No
+2024-07-09,9,7,2024,10:39:52,MBL-01044,Comedores_Mesas,Mesa rectangular moderna,Moderno,1326604,845124,5,Verano,En_linea,Urbana,True,Si
+2024-07-11,11,7,2024,17:42:33,MBL-00395,Otros_Muebles,Mueble para TV,Funcional,813446,456049,5,Invierno,En_linea,Rural,True,Si
+2024-07-11,11,7,2024,15:58:33,MBL-01048,Sillas,Silla tipo puff,Funcional,243921,169236,,Otono,Tienda_fisica,Suburbana,False,No
+2024-07-12,12,7,2024,11:36:40,MBL-02009,Comedores_Mesas,Mesa de comedor 6 puestos,Funcional,317659,233140,2,Invierno,En_linea,Suburbana,False,Si
+2024-07-14,14,7,2024,20:49:17,MBL-00841,Salas_Sofas,Sofa 3 puestos moderno,Moderno,223570,191298,3,Otono,Tienda_fisica,Rural,True,Si
+2024-07-16,16,7,2024,19:57:28,MBL-02296,Otros_Muebles,Mueble para TV,Funcional,213795,134298,8,Verano,Tienda_fisica,Suburbana,False,Si
+2024-08-01,1,8,2024,11:33:54,MBL-01947,Sillas,Silla tapizada en cuero sintetico,Funcional,992358,567983,8,Otono,Tienda_fisica,Suburbana,True,Si
+2024-08-01,1,8,2024,09:47:21,MBL-02093,Otros_Muebles,Zapatero,Funcional,566780,397756,2,Otono,En_linea,Rural,True,Si
+2024-08-02,2,8,2024,19:23:47,MBL-01390,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,1016821,672408,,Invierno,En_linea,Urbana,False,No
+2024-08-02,2,8,2024,17:48:46,MBL-01014,Otros_Muebles,Baul decorativo,Funcional,270968,224034,2,Invierno,Tienda_fisica,Rural,True,Si
+2024-08-04,4,8,2024,07:37:59,MBL-00097,Otros_Muebles,Comoda de habitacion,Funcional,1140919,694322,7,Verano,En_linea,Suburbana,False,Si
+2024-08-04,4,8,2024,08:37:10,MBL-00703,Salas_Sofas,Sofa 3 puestos moderno,Moderno,805888,465437,6,Primavera,Tienda_fisica,Rural,True,Si
+2024-08-05,5,8,2024,20:59:38,MBL-00924,Otros_Muebles,Zapatero,Funcional,1639739,845409,5,Verano,Tienda_fisica,Suburbana,False,Si
+2024-08-05,5,8,2024,16:34:05,MBL-01277,Comedores_Mesas,Mesa de comedor 6 puestos,Funcional,635681,526593,4,Primavera,En_linea,Suburbana,False,Si
+2024-08-05,5,8,2024,10:08:44,MBL-00590,Otros_Muebles,Mueble para TV,Funcional,473425,284642,1,Verano,En_linea,Rural,False,Si
+2024-08-06,6,8,2024,18:06:34,MBL-01162,Sillas,Silla tipo bar alta,Funcional,431966,302596,,Otono,Tienda_fisica,Urbana,True,No
+2024-08-06,6,8,2024,12:21:11,MBL-00978,Salas_Sofas,Sofa modular 3 piezas,Funcional,292566,209002,5,Verano,Tienda_fisica,Rural,False,Si
+2024-08-06,6,8,2024,18:13:32,MBL-02346,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,1403431,921896,,Primavera,En_linea,Rural,True,No
+2024-08-07,7,8,2024,10:45:59,MBL-00118,Sillas,Silla tipo lounge,Moderno,535826,325867,2,Primavera,En_linea,Rural,False,Si
+2024-08-07,7,8,2024,12:52:35,MBL-00894,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,914930,576512,,Primavera,Tienda_fisica,Rural,False,No
+2024-08-08,8,8,2024,10:49:22,MBL-02246,Comedores_Mesas,Mesa de comedor 6 puestos,Funcional,1138602,593818,,Primavera,En_linea,Suburbana,False,No
+2024-08-08,8,8,2024,13:24:36,MBL-00031,Otros_Muebles,Tocador,Funcional,1293581,997000,1,Invierno,Tienda_fisica,Suburbana,True,Si
+2024-08-08,8,8,2024,16:50:41,MBL-00538,Otros_Muebles,Biblioteca de madera,Rustico,645227,575637,,Otono,En_linea,Urbana,True,No
+2024-08-08,8,8,2024,16:39:41,MBL-00900,Comedores_Mesas,Mesa redonda comedor,Funcional,353915,258599,8,Otono,Tienda_fisica,Rural,False,Si
+2024-08-09,9,8,2024,18:07:05,MBL-01349,Comedores_Mesas,Mesa de comedor en vidrio,Funcional,1977769,1554331,1,Verano,En_linea,Rural,True,Si
+2024-08-09,9,8,2024,17:06:15,MBL-01240,Salas_Sofas,Sofa 3 puestos moderno,Moderno,533946,390398,6,Verano,Tienda_fisica,Suburbana,True,Si
+2024-08-09,9,8,2024,20:25:40,MBL-00118,Sillas,Silla tipo lounge,Moderno,535826,325867,2,Primavera,En_linea,Rural,True,Si
+2024-08-09,9,8,2024,11:09:33,MBL-00781,Sillas,Silla minimalista,Moderno,1449107,986143,5,Verano,En_linea,Urbana,True,Si
+2024-08-10,10,8,2024,13:55:47,MBL-00433,Comedores_Mesas,Mesa extensible,Funcional,1312793,697595,3,Otono,Tienda_fisica,Suburbana,False,Si
+2024-08-10,10,8,2024,10:20:40,MBL-01112,Salas_Sofas,Sofa con chaise longue,Funcional,603993,336545,2,Primavera,En_linea,Rural,True,Si
+2024-08-10,10,8,2024,15:50:32,MBL-00170,Otros_Muebles,Baul decorativo,Funcional,1263607,791335,8,Invierno,En_linea,Rural,False,Si
+2024-08-10,10,8,2024,16:20:46,MBL-00444,Otros_Muebles,Biblioteca de madera,Rustico,867156,681385,2,Primavera,Tienda_fisica,Rural,True,Si
+2024-08-12,12,8,2024,14:31:48,MBL-01669,Salas_Sofas,Sofa 3 puestos moderno,Moderno,409460,256308,1,Primavera,En_linea,Urbana,True,Si
+2024-09-01,1,9,2024,17:52:52,MBL-01787,Comedores_Mesas,Mesa de comedor en madera,Rustico,1346005,1142443,3,Verano,Tienda_fisica,Suburbana,False,Si
+2024-09-01,1,9,2024,17:21:41,MBL-02378,Comedores_Mesas,Mesa rectangular moderna,Moderno,1620173,1261195,,Verano,En_linea,Suburbana,False,No
+2024-09-01,1,9,2024,19:49:30,MBL-02462,Sillas,Silla tipo bar alta,Funcional,1784567,1037950,1,Invierno,En_linea,Suburbana,False,Si
+2024-09-01,1,9,2024,09:05:08,MBL-01912,Comedores_Mesas,Mesa de comedor 6 puestos,Funcional,1777971,891964,5,Otono,En_linea,Suburbana,False,Si
+2024-09-02,2,9,2024,14:39:43,MBL-02234,Comedores_Mesas,Mesa de noche,Funcional,1734075,1511287,,Primavera,Tienda_fisica,Suburbana,True,No
+2024-09-02,2,9,2024,09:06:32,MBL-00031,Otros_Muebles,Tocador,Funcional,1293581,997000,1,Invierno,Tienda_fisica,Suburbana,False,Si
+2024-09-04,4,9,2024,11:31:32,MBL-00011,Salas_Sofas,Sofa modular 3 piezas,Funcional,237052,124448,,Primavera,En_linea,Urbana,True,No
+2024-09-04,4,9,2024,13:15:01,MBL-02148,Otros_Muebles,Baul decorativo,Funcional,844037,507204,1,Otono,En_linea,Urbana,True,Si
+2024-09-04,4,9,2024,08:44:57,MBL-01358,Otros_Muebles,Armario pequeno,Funcional,959098,690805,4,Otono,Tienda_fisica,Rural,False,Si
+2024-09-04,4,9,2024,13:13:03,MBL-00547,Otros_Muebles,Comoda de habitacion,Funcional,404404,270583,6,Primavera,En_linea,Suburbana,False,Si
+2024-09-05,5,9,2024,19:49:41,MBL-00477,Comedores_Mesas,Mesa de comedor en vidrio,Funcional,332834,278116,,Primavera,En_linea,Suburbana,False,No
+2024-09-05,5,9,2024,12:56:07,MBL-01703,Otros_Muebles,Comoda de habitacion,Funcional,761269,418865,3,Verano,En_linea,Rural,True,Si
+2024-09-06,6,9,2024,07:20:29,MBL-00741,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,1032824,688181,8,Otono,En_linea,Rural,False,Si
+2024-09-07,7,9,2024,19:17:39,MBL-00202,Comedores_Mesas,Mesa de noche,Funcional,351452,312935,,Verano,En_linea,Urbana,True,No
+2024-09-07,7,9,2024,12:48:04,MBL-00269,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,847084,593163,4,Otono,En_linea,Urbana,True,Si
+2024-09-07,7,9,2024,10:52:12,MBL-02229,Salas_Sofas,Sofa 3 puestos moderno,Moderno,735028,585756,,Primavera,En_linea,Suburbana,False,No
+2024-09-07,7,9,2024,08:35:43,MBL-00251,Comedores_Mesas,Mesa rectangular moderna,Moderno,730008,478350,3,Primavera,En_linea,Urbana,True,Si
+2024-09-08,8,9,2024,16:03:24,MBL-02444,Salas_Sofas,Sofa cama sencillo,Funcional,1700570,1097381,8,Primavera,Tienda_fisica,Rural,False,Si
+2024-09-09,9,9,2024,12:39:05,MBL-02056,Salas_Sofas,Sofa con chaise longue,Funcional,1404240,1019248,3,Verano,Tienda_fisica,Rural,False,Si
+2024-09-09,9,9,2024,13:06:57,MBL-00132,Salas_Sofas,Sofa tipo escandinavo,Moderno,599794,468765,,Primavera,En_linea,Rural,False,No
+2024-09-12,12,9,2024,09:15:01,MBL-00381,Otros_Muebles,Zapatero,Funcional,412697,261083,8,Otono,En_linea,Suburbana,False,Si
+2024-10-01,1,10,2024,12:46:23,MBL-02481,Comedores_Mesas,Mesa redonda comedor,Funcional,696382,620416,,Primavera,Tienda_fisica,Urbana,False,No
+2024-10-01,1,10,2024,14:59:04,MBL-02146,Sillas,Silla capitone clasica,Clasico,1678946,1337770,,Primavera,Tienda_fisica,Suburbana,False,No
+2024-10-02,2,10,2024,13:47:05,MBL-01156,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,1554890,904603,4,Invierno,Tienda_fisica,Rural,True,Si
+2024-10-03,3,10,2024,19:37:22,MBL-02412,Otros_Muebles,Baul decorativo,Funcional,452995,326880,4,Verano,Tienda_fisica,Rural,False,Si
+2024-10-03,3,10,2024,07:23:21,MBL-00163,Comedores_Mesas,Mesa de comedor 6 puestos,Funcional,1340353,785844,4,Primavera,Tienda_fisica,Rural,False,Si
+2024-10-04,4,10,2024,07:34:49,MBL-02289,Salas_Sofas,Sofa 2 puestos compacto,Funcional,1067674,744364,2,Primavera,Tienda_fisica,Urbana,False,Si
+2024-10-05,5,10,2024,19:32:31,MBL-00110,Otros_Muebles,Banco de madera,Rustico,338564,177772,6,Otono,En_linea,Urbana,True,Si
+2024-10-05,5,10,2024,10:34:07,MBL-00357,Comedores_Mesas,Mesa extensible,Funcional,247720,145744,3,Primavera,En_linea,Suburbana,True,Si
+2024-10-06,6,10,2024,09:00:45,MBL-02413,Sillas,Silla plastica moderna,Moderno,1074061,766691,7,Primavera,Tienda_fisica,Rural,True,Si
+2024-10-06,6,10,2024,16:04:24,MBL-01665,Comedores_Mesas,Mesa de centro,Funcional,1985884,1475222,9,Verano,En_linea,Suburbana,True,Si
+2024-10-06,6,10,2024,19:36:30,MBL-00437,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,330973,268834,6,Otono,Tienda_fisica,Suburbana,False,Si
+2024-10-07,7,10,2024,08:50:14,MBL-02461,Comedores_Mesas,Mesa de centro,Funcional,1988927,1428603,4,Verano,En_linea,Rural,False,Si
+2024-10-07,7,10,2024,11:38:37,MBL-01116,Otros_Muebles,Mueble para TV,Funcional,1244155,665383,4,Otono,En_linea,Rural,True,Si
+2024-10-07,7,10,2024,10:54:48,MBL-01046,Comedores_Mesas,Mesa de comedor en madera,Rustico,1308554,735368,5,Invierno,En_linea,Suburbana,True,Si
+2024-10-08,8,10,2024,18:23:28,MBL-01216,Salas_Sofas,Sofa cama sencillo,Funcional,597385,373218,3,Otono,En_linea,Suburbana,False,Si
+2024-10-08,8,10,2024,17:12:13,MBL-00312,Salas_Sofas,Sofa modular 3 piezas,Funcional,341221,258047,,Verano,En_linea,Suburbana,False,No
+2024-10-08,8,10,2024,07:31:35,MBL-01991,Salas_Sofas,Sofa 3 puestos moderno,Moderno,1577923,953799,7,Invierno,Tienda_fisica,Urbana,False,Si
+2024-10-08,8,10,2024,12:19:17,MBL-00061,Comedores_Mesas,Mesa rectangular moderna,Moderno,899619,735714,1,Verano,En_linea,Rural,True,Si
+2024-10-09,9,10,2024,17:01:46,MBL-00274,Sillas,Silla giratoria,Funcional,1843833,1260935,2,Otono,Tienda_fisica,Urbana,False,Si
+2024-10-10,10,10,2024,18:45:44,MBL-00959,Salas_Sofas,Sofa cama sencillo,Funcional,499310,388890,,Primavera,Tienda_fisica,Rural,False,No
+2024-10-10,10,10,2024,09:29:17,MBL-00854,Comedores_Mesas,Mesa de centro,Funcional,1816498,1276678,2,Primavera,En_linea,Rural,False,Si
+2024-10-10,10,10,2024,15:24:37,MBL-01176,Comedores_Mesas,Mesa extensible,Funcional,1171974,717740,,Verano,En_linea,Urbana,True,No
+2024-10-11,11,10,2024,10:27:35,MBL-00926,Comedores_Mesas,Mesa de comedor 6 puestos,Funcional,240445,179807,4,Otono,Tienda_fisica,Suburbana,False,Si
+2024-10-15,15,10,2024,14:24:21,MBL-01023,Comedores_Mesas,Mesa de noche,Funcional,1863913,1132187,,Otono,Tienda_fisica,Rural,True,No
+2024-10-15,15,10,2024,10:03:36,MBL-00374,Salas_Sofas,Sofa en L pequeno,Funcional,1429412,954532,,Invierno,Tienda_fisica,Rural,False,No
+2024-10-15,15,10,2024,11:52:01,MBL-00328,Salas_Sofas,Sofa cama sencillo,Funcional,1301097,700198,,Otono,Tienda_fisica,Urbana,False,No
+2024-10-15,15,10,2024,19:29:58,MBL-00501,Salas_Sofas,Sofa tapizado en tela,Funcional,1456691,1120314,8,Verano,Tienda_fisica,Rural,False,Si
+2024-10-16,16,10,2024,12:14:37,MBL-01451,Sillas,Silla tipo puff,Funcional,1094915,557840,5,Otono,Tienda_fisica,Suburbana,False,Si
+2024-10-16,16,10,2024,10:28:14,MBL-02188,Salas_Sofas,Sofa reclinable manual,Funcional,1578917,796226,7,Otono,Tienda_fisica,Urbana,True,Si
+2024-10-16,16,10,2024,12:58:38,MBL-00585,Comedores_Mesas,Mesa de centro,Funcional,1340122,1045906,6,Primavera,Tienda_fisica,Rural,False,Si
+2024-10-16,16,10,2024,13:30:56,MBL-02132,Comedores_Mesas,Mesa extensible,Funcional,222694,139145,,Invierno,En_linea,Urbana,False,No
+2024-10-17,17,10,2024,12:52:54,MBL-00221,Comedores_Mesas,Mesa de comedor en madera,Rustico,1383703,1189188,6,Verano,Tienda_fisica,Urbana,True,Si
+2024-10-20,20,10,2024,09:13:14,MBL-00169,Salas_Sofas,Sofa en L pequeno,Funcional,273395,217469,9,Primavera,En_linea,Urbana,False,Si
+2024-11-01,1,11,2024,11:52:34,MBL-02151,Comedores_Mesas,Mesa rectangular moderna,Moderno,803374,418923,,Invierno,En_linea,Urbana,False,No
+2024-11-01,1,11,2024,08:57:04,MBL-01346,Sillas,Silla giratoria,Funcional,965888,736551,2,Verano,Tienda_fisica,Rural,True,Si
+2024-11-02,2,11,2024,20:16:17,MBL-00993,Salas_Sofas,Sofa minimalista,Moderno,689861,588030,6,Primavera,Tienda_fisica,Urbana,False,Si
+2024-11-02,2,11,2024,11:59:15,MBL-00043,Comedores_Mesas,Mesa extensible,Funcional,261899,219568,,Otono,Tienda_fisica,Rural,True,No
+2024-11-03,3,11,2024,19:58:35,MBL-02308,Salas_Sofas,Sofa con chaise longue,Funcional,1310720,1156290,9,Invierno,En_linea,Urbana,False,Si
+2024-11-04,4,11,2024,12:42:03,MBL-02098,Otros_Muebles,Armario pequeno,Funcional,1342248,795805,,Primavera,Tienda_fisica,Urbana,False,No
+2024-11-04,4,11,2024,10:06:34,MBL-01521,Otros_Muebles,Estanteria moderna,Moderno,308481,204992,1,Otono,Tienda_fisica,Urbana,False,Si
+2024-11-04,4,11,2024,16:30:58,MBL-01180,Comedores_Mesas,Mesa de comedor 6 puestos,Funcional,1174280,771311,,Otono,En_linea,Urbana,True,No
+2024-11-04,4,11,2024,08:19:47,MBL-01157,Salas_Sofas,Sofa 3 puestos moderno,Moderno,485489,308851,5,Verano,En_linea,Urbana,False,Si
+2024-11-05,5,11,2024,12:49:30,MBL-02109,Comedores_Mesas,Mesa de comedor en madera,Rustico,698428,616374,3,Invierno,En_linea,Urbana,True,Si
+2024-11-06,6,11,2024,19:05:30,MBL-01773,Sillas,Silla giratoria,Funcional,1805752,1012256,3,Otono,Tienda_fisica,Suburbana,True,Si
+2024-11-06,6,11,2024,10:40:09,MBL-02327,Salas_Sofas,Sofa 2 puestos compacto,Funcional,1678157,1303087,5,Primavera,En_linea,Rural,False,Si
+2024-11-06,6,11,2024,13:05:46,MBL-02382,Comedores_Mesas,Mesa de comedor 6 puestos,Funcional,1743612,1198936,8,Invierno,Tienda_fisica,Urbana,False,Si
+2024-11-07,7,11,2024,13:47:51,MBL-01801,Salas_Sofas,Sofa reclinable doble,Funcional,1921703,1022819,5,Primavera,En_linea,Urbana,True,Si
+2024-11-07,7,11,2024,10:51:37,MBL-01006,Sillas,Silla plastica moderna,Moderno,1385810,1038044,7,Primavera,En_linea,Suburbana,True,Si
+2024-11-07,7,11,2024,17:07:30,MBL-01395,Otros_Muebles,Banco de madera,Rustico,806606,639315,6,Primavera,En_linea,Urbana,True,Si
+2024-11-08,8,11,2024,19:00:50,MBL-01009,Salas_Sofas,Sofa tapizado en tela,Funcional,649402,544820,9,Otono,En_linea,Rural,True,Si
+2024-11-08,8,11,2024,16:46:02,MBL-02150,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,1690849,959630,6,Otono,En_linea,Rural,True,Si
+2024-11-08,8,11,2024,18:17:55,MBL-02106,Otros_Muebles,Escritorio sencillo,Funcional,770171,661421,1,Primavera,Tienda_fisica,Suburbana,False,Si
+2024-11-08,8,11,2024,18:39:16,MBL-00975,Comedores_Mesas,Mesa de comedor en madera,Rustico,256130,213935,6,Primavera,En_linea,Urbana,True,Si
+2024-11-09,9,11,2024,15:12:31,MBL-00413,Otros_Muebles,Mueble para TV,Funcional,1911093,1513085,,Primavera,En_linea,Suburbana,False,No
+2024-11-10,10,11,2024,07:21:07,MBL-01138,Sillas,Silla plastica moderna,Moderno,1091264,563118,,Invierno,En_linea,Urbana,True,No
+2024-11-12,12,11,2024,14:32:50,MBL-00256,Sillas,Poltrona moderna,Moderno,1202242,740824,5,Verano,En_linea,Urbana,True,Si
+2024-11-12,12,11,2024,08:47:30,MBL-01017,Salas_Sofas,Sofa tapizado en tela,Funcional,525036,280391,2,Verano,Tienda_fisica,Rural,False,Si
+2024-11-12,12,11,2024,08:49:46,MBL-01402,Sillas,Silla de comedor moderna,Moderno,501715,326925,,Verano,En_linea,Rural,True,No
+2024-11-12,12,11,2024,20:57:01,MBL-00300,Comedores_Mesas,Mesa rectangular moderna,Moderno,353625,203703,8,Verano,Tienda_fisica,Rural,True,Si
+2024-11-13,13,11,2024,09:20:00,MBL-02386,Otros_Muebles,Tocador,Funcional,1247958,1065099,,Invierno,En_linea,Urbana,False,No
+2024-11-13,13,11,2024,17:41:08,MBL-01192,Salas_Sofas,Sofa modular 3 piezas,Funcional,1247907,885882,5,Otono,En_linea,Suburbana,False,Si
+2024-11-15,15,11,2024,10:58:09,MBL-00187,Comedores_Mesas,Mesa de comedor en madera,Rustico,1671000,918628,6,Primavera,Tienda_fisica,Urbana,True,Si
+2024-11-15,15,11,2024,19:01:37,MBL-01844,Otros_Muebles,Baul decorativo,Funcional,1303291,1082431,7,Otono,En_linea,Rural,True,Si
+2024-11-15,15,11,2024,19:04:03,MBL-00782,Sillas,Silla capitone clasica,Clasico,1176904,674810,3,Verano,En_linea,Urbana,False,Si
+2024-12-01,1,12,2024,15:36:36,MBL-00491,Sillas,Silla tipo lounge,Moderno,1020182,583240,4,Otono,En_linea,Suburbana,False,Si
+2024-12-01,1,12,2024,14:06:54,MBL-00854,Comedores_Mesas,Mesa de centro,Funcional,1816498,1276678,2,Primavera,En_linea,Rural,False,Si
+2024-12-01,1,12,2024,15:25:25,MBL-02119,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,350235,217491,3,Invierno,En_linea,Urbana,True,Si
+2024-12-01,1,12,2024,12:48:22,MBL-02049,Otros_Muebles,Biblioteca de madera,Rustico,1178369,904458,,Otono,En_linea,Rural,False,No
+2024-12-02,2,12,2024,13:31:48,MBL-01516,Sillas,Silla escandinava,Moderno,213613,129008,,Primavera,En_linea,Urbana,True,No
+2024-12-02,2,12,2024,14:03:49,MBL-00302,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,1156438,998191,4,Primavera,En_linea,Rural,False,Si
+2024-12-03,3,12,2024,13:23:25,MBL-01442,Sillas,Silla de comedor moderna,Moderno,369021,317058,2,Primavera,En_linea,Urbana,True,Si
+2024-12-03,3,12,2024,08:55:56,MBL-02063,Sillas,Silla ergonomica,Moderno,1651527,1406937,9,Primavera,En_linea,Urbana,False,Si
+2024-12-03,3,12,2024,07:17:26,MBL-00469,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,602473,529475,,Verano,En_linea,Suburbana,True,No
+2024-12-04,4,12,2024,07:03:47,MBL-01915,Comedores_Mesas,Mesa de comedor 6 puestos,Funcional,1007499,669297,3,Invierno,Tienda_fisica,Rural,True,Si
+2024-12-04,4,12,2024,07:09:03,MBL-02415,Sillas,Silla ergonomica,Moderno,1109819,628703,6,Verano,Tienda_fisica,Rural,False,Si
+2024-12-04,4,12,2024,09:23:49,MBL-01886,Comedores_Mesas,Mesa de comedor en madera,Rustico,1030803,745425,,Otono,En_linea,Rural,True,No
+2024-12-06,6,12,2024,12:57:51,MBL-01094,Otros_Muebles,Estanteria moderna,Moderno,1122839,821610,6,Otono,En_linea,Rural,True,Si
+2024-12-07,7,12,2024,20:26:02,MBL-02195,Comedores_Mesas,Mesa rectangular moderna,Moderno,399781,270358,,Primavera,Tienda_fisica,Urbana,False,No
+2024-12-08,8,12,2024,18:01:30,MBL-01496,Salas_Sofas,Sofa reclinable doble,Funcional,1402783,949464,2,Invierno,Tienda_fisica,Rural,True,Si
+2024-12-08,8,12,2024,10:55:46,MBL-00882,Otros_Muebles,Zapatero,Funcional,1409407,948444,,Verano,Tienda_fisica,Rural,True,No
+2024-12-08,8,12,2024,15:09:25,MBL-00630,Comedores_Mesas,Mesa auxiliar pequena,Funcional,654386,546672,,Primavera,Tienda_fisica,Urbana,False,No
+2024-12-09,9,12,2024,10:53:18,MBL-00169,Salas_Sofas,Sofa en L pequeno,Funcional,273395,217469,,Primavera,En_linea,Urbana,True,No
+2024-12-09,9,12,2024,16:40:17,MBL-01726,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,312125,247231,9,Verano,En_linea,Urbana,False,Si
+2024-12-09,9,12,2024,16:01:26,MBL-00272,Comedores_Mesas,Mesa de comedor 6 puestos,Funcional,1658204,1011308,1,Primavera,En_linea,Suburbana,True,Si
+2024-12-09,9,12,2024,20:32:14,MBL-00822,Otros_Muebles,Zapatero,Funcional,208338,109708,7,Otono,Tienda_fisica,Rural,True,Si
+2024-12-11,11,12,2024,14:08:19,MBL-02163,Comedores_Mesas,Mesa de comedor en vidrio,Funcional,834275,570944,7,Primavera,Tienda_fisica,Suburbana,False,Si
+2024-12-12,12,12,2024,12:12:06,MBL-01554,Comedores_Mesas,Mesa de comedor en madera,Rustico,1791572,1294368,4,Otono,En_linea,Urbana,True,Si
+2024-12-14,14,12,2024,10:00:06,MBL-02191,Otros_Muebles,Mueble para TV,Funcional,668516,432968,9,Primavera,En_linea,Rural,False,Si
+2024-12-14,14,12,2024,11:12:46,MBL-01236,Salas_Sofas,Sofa 3 puestos moderno,Moderno,863347,594315,5,Otono,Tienda_fisica,Urbana,True,Si
+2024-12-15,15,12,2024,07:56:47,MBL-00329,Sillas,Silla giratoria,Funcional,955280,641452,,Primavera,En_linea,Suburbana,False,No
+2024-12-16,16,12,2024,09:23:17,MBL-00230,Otros_Muebles,Mueble para TV,Funcional,1336050,926725,8,Primavera,En_linea,Suburbana,False,Si
+2024-12-16,16,12,2024,14:10:42,MBL-00723,Salas_Sofas,Sofa 3 puestos moderno,Moderno,319693,170531,1,Invierno,Tienda_fisica,Suburbana,False,Si
+2024-12-16,16,12,2024,13:31:44,MBL-01940,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,338705,201959,8,Otono,En_linea,Suburbana,False,Si
+2024-12-16,16,12,2024,13:29:55,MBL-01981,Comedores_Mesas,Mesa auxiliar pequena,Funcional,534983,302042,,Otono,En_linea,Rural,True,No
+2024-12-17,17,12,2024,18:19:53,MBL-01430,Otros_Muebles,Armario pequeno,Funcional,1762253,965988,5,Invierno,En_linea,Rural,True,Si
+2024-12-17,17,12,2024,20:33:33,MBL-01177,Comedores_Mesas,Mesa de comedor en vidrio,Funcional,1603722,913157,2,Invierno,Tienda_fisica,Suburbana,False,Si
+2024-12-21,21,12,2024,19:42:30,MBL-00719,Sillas,Silla tipo bar alta,Funcional,423735,333690,6,Verano,En_linea,Suburbana,False,Si
+2025-01-01,1,1,2025,13:36:16,MBL-02156,Salas_Sofas,Sofa clasico de madera,Rustico,631773,358412,,Primavera,Tienda_fisica,Suburbana,False,No
+2025-01-01,1,1,2025,11:56:12,MBL-00103,Otros_Muebles,Estanteria moderna,Moderno,765841,612258,,Verano,En_linea,Suburbana,True,No
+2025-01-01,1,1,2025,08:35:44,MBL-01673,Comedores_Mesas,Mesa extensible,Funcional,1762502,1194344,5,Invierno,Tienda_fisica,Rural,False,Si
+2025-01-02,2,1,2025,18:14:11,MBL-01324,Comedores_Mesas,Mesa auxiliar pequena,Funcional,594585,375345,3,Invierno,Tienda_fisica,Urbana,True,Si
+2025-01-02,2,1,2025,18:54:57,MBL-01782,Comedores_Mesas,Mesa auxiliar pequena,Funcional,1823172,1447136,9,Invierno,En_linea,Urbana,True,Si
+2025-01-02,2,1,2025,10:56:48,MBL-00119,Comedores_Mesas,Mesa de comedor en vidrio,Funcional,1806606,1512283,,Primavera,Tienda_fisica,Suburbana,False,No
+2025-01-03,3,1,2025,11:57:34,MBL-01785,Sillas,Silla minimalista,Moderno,1386837,999835,1,Verano,En_linea,Rural,False,Si
+2025-01-03,3,1,2025,15:29:56,MBL-01255,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,1434018,872819,,Otono,En_linea,Rural,False,No
+2025-01-03,3,1,2025,14:34:26,MBL-01960,Comedores_Mesas,Mesa rectangular moderna,Moderno,1614173,1161293,2,Otono,Tienda_fisica,Suburbana,True,Si
+2025-01-04,4,1,2025,19:37:26,MBL-00234,Comedores_Mesas,Mesa rectangular moderna,Moderno,1086532,959534,2,Verano,En_linea,Suburbana,False,Si
+2025-01-04,4,1,2025,13:22:27,MBL-00124,Comedores_Mesas,Mesa de comedor en vidrio,Funcional,398093,343944,9,Verano,En_linea,Urbana,False,Si
+2025-01-04,4,1,2025,17:27:27,MBL-00724,Comedores_Mesas,Mesa de noche,Funcional,1534017,778746,8,Invierno,En_linea,Urbana,False,Si
+2025-01-04,4,1,2025,12:21:56,MBL-02298,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,266098,216408,,Invierno,Tienda_fisica,Urbana,False,No
+2025-01-05,5,1,2025,19:44:56,MBL-02346,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,1403431,921896,7,Primavera,En_linea,Rural,True,Si
+2025-01-05,5,1,2025,08:00:06,MBL-00123,Otros_Muebles,Mueble para TV,Funcional,772406,520236,,Verano,En_linea,Urbana,False,No
+2025-01-05,5,1,2025,07:05:18,MBL-00480,Comedores_Mesas,Mesa de comedor en vidrio,Funcional,1141576,1013837,,Otono,En_linea,Suburbana,False,No
+2025-01-05,5,1,2025,11:38:30,MBL-01030,Comedores_Mesas,Mesa de comedor en vidrio,Funcional,1692048,1143649,8,Invierno,En_linea,Suburbana,False,Si
+2025-01-06,6,1,2025,12:05:28,MBL-01473,Sillas,Silla tapizada en tela,Funcional,1781328,1086781,3,Otono,En_linea,Rural,True,Si
+2025-01-06,6,1,2025,07:05:41,MBL-00855,Salas_Sofas,Sofa 2 puestos compacto,Funcional,569251,327415,4,Otono,Tienda_fisica,Suburbana,False,Si
+2025-01-06,6,1,2025,07:00:19,MBL-00003,Comedores_Mesas,Mesa auxiliar pequena,Funcional,1517589,1106947,,Otono,En_linea,Suburbana,False,No
+2025-01-07,7,1,2025,07:43:58,MBL-01064,Comedores_Mesas,Mesa rectangular moderna,Moderno,951980,635392,1,Verano,Tienda_fisica,Suburbana,False,Si
+2025-01-11,11,1,2025,20:44:19,MBL-00355,Sillas,Silla plegable,Funcional,327024,176829,,Otono,Tienda_fisica,Suburbana,False,No
+2025-01-12,12,1,2025,18:43:35,MBL-00110,Otros_Muebles,Banco de madera,Rustico,338564,177772,,Otono,En_linea,Urbana,True,No
+2025-01-16,16,1,2025,09:02:03,MBL-00547,Otros_Muebles,Comoda de habitacion,Funcional,404404,270583,6,Primavera,En_linea,Suburbana,False,Si
+2025-02-02,2,2,2025,09:24:39,MBL-00595,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,1814219,1043931,7,Verano,Tienda_fisica,Urbana,False,Si
+2025-02-03,3,2,2025,17:16:53,MBL-01605,Otros_Muebles,Estanteria moderna,Moderno,324963,200948,,Otono,En_linea,Suburbana,False,No
+2025-02-03,3,2,2025,14:12:47,MBL-02071,Otros_Muebles,Banco de madera,Rustico,1562153,1093543,4,Verano,Tienda_fisica,Suburbana,True,Si
+2025-02-03,3,2,2025,20:00:31,MBL-01704,Salas_Sofas,Sofa reclinable doble,Funcional,1111055,983719,,Primavera,Tienda_fisica,Suburbana,False,No
+2025-02-04,4,2,2025,15:30:31,MBL-02079,Comedores_Mesas,Mesa de comedor en madera,Rustico,1972981,1757185,5,Primavera,Tienda_fisica,Urbana,True,Si
+2025-02-04,4,2,2025,17:32:43,MBL-01827,Salas_Sofas,Sofa cama sencillo,Funcional,275512,140188,7,Verano,En_linea,Suburbana,True,Si
+2025-02-04,4,2,2025,09:26:41,MBL-00130,Comedores_Mesas,Mesa rectangular moderna,Moderno,1119345,733238,3,Otono,Tienda_fisica,Rural,False,Si
+2025-02-04,4,2,2025,17:27:05,MBL-02333,Otros_Muebles,Banco de madera,Rustico,1286832,975694,7,Otono,En_linea,Rural,False,Si
+2025-02-05,5,2,2025,13:45:12,MBL-01189,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,741734,390498,,Invierno,Tienda_fisica,Rural,True,No
+2025-02-06,6,2,2025,20:38:14,MBL-02405,Salas_Sofas,Sofa minimalista,Moderno,1418817,1234972,1,Invierno,Tienda_fisica,Rural,True,Si
+2025-02-06,6,2,2025,12:40:43,MBL-00256,Sillas,Poltrona moderna,Moderno,1202242,740824,5,Verano,En_linea,Urbana,False,Si
+2025-02-06,6,2,2025,18:49:35,MBL-01302,Comedores_Mesas,Mesa redonda comedor,Funcional,1885182,1650149,1,Invierno,En_linea,Urbana,False,Si
+2025-02-07,7,2,2025,15:13:05,MBL-01135,Sillas,Silla antigua restaurada,Clasico,1429866,768568,4,Verano,En_linea,Urbana,True,Si
+2025-02-09,9,2,2025,14:30:26,MBL-00575,Salas_Sofas,Sofa clasico de madera,Rustico,1752255,1295034,3,Verano,Tienda_fisica,Suburbana,False,Si
+2025-02-10,10,2,2025,15:26:26,MBL-00722,Comedores_Mesas,Mesa de comedor en vidrio,Funcional,526220,297075,5,Verano,En_linea,Suburbana,False,Si
+2025-03-01,1,3,2025,17:16:36,MBL-01073,Comedores_Mesas,Mesa de comedor en vidrio,Funcional,275768,230554,,Invierno,Tienda_fisica,Urbana,False,No
+2025-03-02,2,3,2025,18:27:17,MBL-01844,Otros_Muebles,Baul decorativo,Funcional,1303291,1082431,7,Otono,En_linea,Rural,False,Si
+2025-03-02,2,3,2025,17:37:09,MBL-00287,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,1038076,917920,,Invierno,En_linea,Suburbana,True,No
+2025-03-03,3,3,2025,19:34:36,MBL-00182,Comedores_Mesas,Mesa de centro,Funcional,404252,337224,5,Otono,En_linea,Urbana,True,Si
+2025-03-03,3,3,2025,17:11:05,MBL-00998,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,446274,381313,,Otono,En_linea,Urbana,False,No
+2025-03-03,3,3,2025,08:52:31,MBL-01081,Sillas,Silla minimalista,Moderno,1615421,1119927,5,Primavera,En_linea,Suburbana,True,Si
+2025-03-04,4,3,2025,14:38:51,MBL-00253,Comedores_Mesas,Mesa de comedor en vidrio,Funcional,1732046,1046090,,Otono,Tienda_fisica,Urbana,False,No
+2025-03-04,4,3,2025,15:21:39,MBL-02406,Sillas,Silla minimalista,Moderno,1290403,728662,,Otono,En_linea,Suburbana,False,No
+2025-03-04,4,3,2025,19:08:16,MBL-02081,Sillas,Silla plastica moderna,Moderno,248901,217494,8,Otono,Tienda_fisica,Rural,False,Si
+2025-03-04,4,3,2025,08:53:28,MBL-02098,Otros_Muebles,Armario pequeno,Funcional,1342248,795805,,Primavera,Tienda_fisica,Urbana,True,No
+2025-03-05,5,3,2025,19:00:12,MBL-01814,Otros_Muebles,Estanteria moderna,Moderno,237701,202058,9,Primavera,En_linea,Rural,False,Si
+2025-03-06,6,3,2025,07:25:58,MBL-00512,Comedores_Mesas,Mesa auxiliar pequena,Funcional,952837,586046,,Primavera,En_linea,Rural,False,No
+2025-03-06,6,3,2025,15:55:23,MBL-01145,Otros_Muebles,Comoda de habitacion,Funcional,680651,547400,4,Verano,Tienda_fisica,Urbana,True,Si
+2025-03-08,8,3,2025,08:11:19,MBL-02075,Comedores_Mesas,Mesa de comedor en madera,Rustico,1783247,1433735,,Invierno,Tienda_fisica,Rural,True,No
+2025-03-08,8,3,2025,10:13:32,MBL-02366,Comedores_Mesas,Mesa rectangular moderna,Moderno,278730,210235,5,Otono,En_linea,Rural,True,Si
+2025-03-08,8,3,2025,14:49:17,MBL-01225,Comedores_Mesas,Mesa de comedor 6 puestos,Funcional,955509,620129,,Otono,Tienda_fisica,Urbana,False,No
+2025-03-08,8,3,2025,14:17:34,MBL-00086,Otros_Muebles,Mueble para TV,Funcional,785330,588930,,Verano,En_linea,Urbana,False,No
+2025-03-09,9,3,2025,07:06:18,MBL-02491,Comedores_Mesas,Mesa de noche,Funcional,714410,635943,9,Invierno,Tienda_fisica,Rural,True,Si
+2025-03-09,9,3,2025,10:34:53,MBL-00429,Sillas,Silla de comedor moderna,Moderno,831647,666731,,Otono,Tienda_fisica,Suburbana,True,No
+2025-03-09,9,3,2025,07:04:02,MBL-00933,Comedores_Mesas,Mesa de comedor en vidrio,Funcional,1971924,1582848,9,Otono,Tienda_fisica,Suburbana,True,Si
+2025-03-09,9,3,2025,12:37:25,MBL-00749,Otros_Muebles,Tocador,Funcional,1831650,1553625,7,Invierno,En_linea,Suburbana,True,Si
+2025-03-10,10,3,2025,14:06:05,MBL-01268,Comedores_Mesas,Mesa de noche,Funcional,1063890,716570,6,Verano,En_linea,Rural,False,Si
+2025-03-10,10,3,2025,08:20:22,MBL-01141,Sillas,Silla industrial metal-madera,Moderno,1684426,1002669,,Invierno,En_linea,Rural,False,No
+2025-03-10,10,3,2025,11:39:50,MBL-00817,Comedores_Mesas,Mesa de centro,Funcional,1264296,876910,9,Invierno,Tienda_fisica,Urbana,False,Si
+2025-03-10,10,3,2025,09:46:22,MBL-01363,Comedores_Mesas,Mesa rectangular moderna,Moderno,1321340,858056,8,Invierno,En_linea,Suburbana,True,Si
+2025-03-11,11,3,2025,15:12:53,MBL-01297,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,501469,357505,4,Invierno,En_linea,Urbana,False,Si
+2025-03-12,12,3,2025,14:58:26,MBL-00678,Salas_Sofas,Sofa cama sencillo,Funcional,916140,781171,,Primavera,Tienda_fisica,Suburbana,False,No
+2025-03-12,12,3,2025,20:43:15,MBL-01045,Sillas,Silla de comedor moderna,Moderno,1794760,1518122,,Otono,Tienda_fisica,Urbana,False,No
+2025-03-13,13,3,2025,08:41:45,MBL-00193,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,1820753,917604,6,Verano,Tienda_fisica,Urbana,True,Si
+2025-03-13,13,3,2025,12:44:36,MBL-01381,Sillas,Silla plastica moderna,Moderno,494343,346520,,Otono,Tienda_fisica,Rural,False,No
+2025-03-13,13,3,2025,19:57:35,MBL-01020,Comedores_Mesas,Mesa de comedor en vidrio,Funcional,261103,152567,8,Otono,En_linea,Urbana,False,Si
+2025-03-13,13,3,2025,09:35:56,MBL-01715,Salas_Sofas,Sofa en L pequeno,Funcional,304695,230078,6,Invierno,Tienda_fisica,Urbana,True,Si
+2025-03-16,16,3,2025,16:58:05,MBL-00992,Salas_Sofas,Sofa en cuero sintetico,Funcional,1450454,1077308,,Primavera,En_linea,Rural,True,No
+2025-03-16,16,3,2025,14:22:07,MBL-00056,Comedores_Mesas,Mesa auxiliar pequena,Funcional,1859374,1640053,,Verano,Tienda_fisica,Suburbana,False,No
+2025-03-17,17,3,2025,11:49:09,MBL-00488,Comedores_Mesas,Mesa de comedor 6 puestos,Funcional,705734,495367,7,Otono,En_linea,Rural,True,Si
+2025-03-17,17,3,2025,10:23:23,MBL-00436,Otros_Muebles,Biblioteca de madera,Rustico,1461744,828705,8,Otono,En_linea,Urbana,True,Si
+2025-03-17,17,3,2025,17:32:14,MBL-01663,Comedores_Mesas,Mesa auxiliar pequena,Funcional,1854906,1334696,5,Otono,Tienda_fisica,Rural,True,Si
+2025-03-18,18,3,2025,15:53:42,MBL-00944,Salas_Sofas,Sofa modular 3 piezas,Funcional,1693535,1521222,9,Invierno,Tienda_fisica,Suburbana,True,Si
+2025-03-19,19,3,2025,09:26:12,MBL-00255,Comedores_Mesas,Mesa de comedor 6 puestos,Funcional,505087,437908,2,Otono,Tienda_fisica,Rural,True,Si
+2025-03-22,22,3,2025,10:30:38,MBL-01418,Sillas,Silla de escritorio basica,Funcional,419798,267966,7,Invierno,Tienda_fisica,Suburbana,False,Si
+2025-03-22,22,3,2025,14:16:42,MBL-00310,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,687498,541290,9,Otono,Tienda_fisica,Rural,True,Si
+2025-03-22,22,3,2025,09:31:02,MBL-01052,Otros_Muebles,Biblioteca de madera,Rustico,1152087,639246,1,Invierno,Tienda_fisica,Rural,True,Si
+2025-04-01,1,4,2025,07:25:42,MBL-01486,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,859631,749735,6,Invierno,Tienda_fisica,Urbana,False,Si
+2025-04-01,1,4,2025,11:27:15,MBL-01340,Comedores_Mesas,Mesa de comedor en madera,Rustico,255175,197389,4,Verano,Tienda_fisica,Suburbana,False,Si
+2025-04-02,2,4,2025,13:51:34,MBL-00179,Otros_Muebles,Banco de madera,Rustico,1886114,1027187,,Primavera,Tienda_fisica,Rural,True,No
+2025-04-03,3,4,2025,17:18:01,MBL-01845,Comedores_Mesas,Mesa de comedor 6 puestos,Funcional,1897537,1395069,3,Otono,Tienda_fisica,Rural,False,Si
+2025-04-03,3,4,2025,08:01:50,MBL-01282,Sillas,Silla plastica moderna,Moderno,1464437,923647,4,Verano,En_linea,Urbana,True,Si
+2025-04-03,3,4,2025,09:56:16,MBL-01923,Sillas,Silla plegable,Funcional,1315261,972956,,Primavera,En_linea,Suburbana,True,No
+2025-04-04,4,4,2025,16:44:02,MBL-02117,Otros_Muebles,Estanteria moderna,Moderno,992582,817422,,Verano,En_linea,Urbana,False,No
+2025-04-05,5,4,2025,10:25:22,MBL-00613,Comedores_Mesas,Mesa de noche,Funcional,1330221,1045049,7,Verano,En_linea,Rural,True,Si
+2025-04-05,5,4,2025,09:46:57,MBL-01312,Comedores_Mesas,Mesa de centro,Funcional,1810670,1236998,7,Otono,Tienda_fisica,Urbana,False,Si
+2025-04-05,5,4,2025,16:52:09,MBL-00882,Otros_Muebles,Zapatero,Funcional,1409407,948444,6,Verano,Tienda_fisica,Rural,False,Si
+2025-04-06,6,4,2025,19:44:25,MBL-00720,Otros_Muebles,Baul decorativo,Funcional,1515561,1201780,1,Otono,En_linea,Suburbana,True,Si
+2025-04-06,6,4,2025,09:23:16,MBL-01813,Salas_Sofas,Sofa en cuero sintetico,Funcional,677084,372219,2,Otono,En_linea,Rural,False,Si
+2025-04-06,6,4,2025,16:55:54,MBL-00315,Comedores_Mesas,Mesa de comedor en madera,Rustico,1704764,1237717,8,Verano,Tienda_fisica,Suburbana,True,Si
+2025-04-07,7,4,2025,18:28:42,MBL-00616,Sillas,Poltrona moderna,Moderno,1857570,1580770,7,Primavera,En_linea,Urbana,True,Si
+2025-04-07,7,4,2025,15:47:49,MBL-00455,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,400155,347494,4,Invierno,Tienda_fisica,Urbana,False,Si
+2025-04-07,7,4,2025,11:55:35,MBL-02253,Sillas,Silla industrial metal-madera,Moderno,1404560,1081841,3,Otono,En_linea,Suburbana,True,Si
+2025-04-09,9,4,2025,09:37:13,MBL-01035,Comedores_Mesas,Mesa de comedor en vidrio,Funcional,338516,200741,,Verano,En_linea,Rural,False,No
+2025-04-09,9,4,2025,17:23:03,MBL-01961,Salas_Sofas,Sofa reclinable doble,Funcional,413005,273036,4,Primavera,Tienda_fisica,Rural,False,Si
+2025-05-01,1,5,2025,10:09:34,MBL-02307,Otros_Muebles,Zapatero,Funcional,356767,189494,,Invierno,Tienda_fisica,Urbana,True,No
+2025-05-01,1,5,2025,19:20:11,MBL-00008,Salas_Sofas,Sofa en cuero sintetico,Funcional,1759117,1188565,4,Invierno,Tienda_fisica,Urbana,False,Si
+2025-05-01,1,5,2025,16:43:56,MBL-02096,Salas_Sofas,Sofa en L pequeno,Funcional,1627138,1233513,,Primavera,Tienda_fisica,Suburbana,True,No
+2025-05-02,2,5,2025,18:28:37,MBL-02414,Sillas,Silla de escritorio basica,Funcional,249566,144295,,Invierno,Tienda_fisica,Rural,False,No
+2025-05-03,3,5,2025,15:20:14,MBL-01912,Comedores_Mesas,Mesa de comedor 6 puestos,Funcional,1777971,891964,,Otono,En_linea,Suburbana,True,No
+2025-05-06,6,5,2025,07:01:08,MBL-00161,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,862010,593849,,Verano,Tienda_fisica,Rural,True,No
+2025-05-06,6,5,2025,19:13:32,MBL-00251,Comedores_Mesas,Mesa rectangular moderna,Moderno,730008,478350,,Primavera,En_linea,Urbana,False,No
+2025-05-06,6,5,2025,12:10:47,MBL-01949,Sillas,Silla de comedor moderna,Moderno,790747,501078,2,Verano,Tienda_fisica,Urbana,False,Si
+2025-05-07,7,5,2025,20:16:06,MBL-01686,Salas_Sofas,Sofa 2 puestos compacto,Funcional,1751626,1318902,4,Otono,En_linea,Rural,False,Si
+2025-05-07,7,5,2025,07:01:19,MBL-01129,Salas_Sofas,Sofa reclinable doble,Funcional,870839,711509,5,Invierno,Tienda_fisica,Urbana,True,Si
+2025-05-07,7,5,2025,17:45:49,MBL-02369,Comedores_Mesas,Mesa de comedor en madera,Rustico,817701,603943,7,Invierno,Tienda_fisica,Suburbana,True,Si
+2025-05-08,8,5,2025,11:50:26,MBL-02127,Comedores_Mesas,Mesa de comedor en madera,Rustico,1342408,849270,3,Otono,Tienda_fisica,Urbana,True,Si
+2025-05-08,8,5,2025,18:22:51,MBL-01500,Salas_Sofas,Sofa tapizado en tela,Funcional,1754001,990216,,Otono,En_linea,Rural,True,No
+2025-05-08,8,5,2025,12:45:44,MBL-01442,Sillas,Silla de comedor moderna,Moderno,369021,317058,2,Primavera,En_linea,Urbana,True,Si
+2025-05-08,8,5,2025,11:42:04,MBL-02424,Salas_Sofas,Sofa 3 puestos moderno,Moderno,1025341,873958,4,Invierno,En_linea,Rural,False,Si
+2025-05-10,10,5,2025,17:58:39,MBL-01146,Otros_Muebles,Comoda de habitacion,Funcional,1781534,1000860,,Invierno,Tienda_fisica,Suburbana,True,No
+2025-05-10,10,5,2025,17:44:51,MBL-00334,Otros_Muebles,Banco de madera,Rustico,408931,251719,7,Otono,En_linea,Rural,True,Si
+2025-05-12,12,5,2025,12:29:48,MBL-00253,Comedores_Mesas,Mesa de comedor en vidrio,Funcional,1732046,1046090,8,Otono,Tienda_fisica,Urbana,True,Si
+2025-05-13,13,5,2025,10:58:34,MBL-00800,Comedores_Mesas,Mesa extensible,Funcional,1860499,1528448,,Invierno,En_linea,Urbana,False,No
+2025-05-13,13,5,2025,17:26:31,MBL-01692,Comedores_Mesas,Mesa de centro,Funcional,1104619,937980,,Otono,Tienda_fisica,Urbana,True,No
+2025-05-14,14,5,2025,13:56:07,MBL-00034,Otros_Muebles,Comoda de habitacion,Funcional,1907994,964922,1,Otono,En_linea,Urbana,True,Si
+2025-05-14,14,5,2025,16:57:08,MBL-00614,Otros_Muebles,Baul decorativo,Funcional,347166,186274,7,Invierno,En_linea,Suburbana,True,Si
+2025-05-14,14,5,2025,16:12:14,MBL-01571,Sillas,Silla plastica moderna,Moderno,1255895,790877,6,Primavera,Tienda_fisica,Rural,False,Si
+2025-05-14,14,5,2025,14:48:16,MBL-02019,Salas_Sofas,Sofa reclinable doble,Funcional,239282,138429,2,Verano,En_linea,Urbana,False,Si
+2025-05-15,15,5,2025,13:47:21,MBL-00774,Comedores_Mesas,Mesa auxiliar pequena,Funcional,915117,653634,9,Invierno,Tienda_fisica,Suburbana,False,Si
+2025-05-15,15,5,2025,13:05:10,MBL-00640,Comedores_Mesas,Mesa de centro,Funcional,879111,463629,,Verano,En_linea,Urbana,True,No
+2025-05-17,17,5,2025,07:16:39,MBL-02454,Comedores_Mesas,Mesa auxiliar pequena,Funcional,825099,634915,7,Otono,En_linea,Suburbana,True,Si
+2025-05-17,17,5,2025,11:25:16,MBL-01524,Comedores_Mesas,Mesa extensible,Funcional,382557,317686,8,Invierno,En_linea,Suburbana,True,Si
+2025-05-18,18,5,2025,09:58:05,MBL-01678,Comedores_Mesas,Mesa de comedor en vidrio,Funcional,925364,763416,,Invierno,En_linea,Suburbana,True,No
+2025-05-18,18,5,2025,13:42:05,MBL-02157,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,455550,380191,1,Verano,En_linea,Suburbana,True,Si
+2025-05-18,18,5,2025,19:15:36,MBL-01776,Otros_Muebles,Zapatero,Funcional,767732,562513,,Primavera,En_linea,Suburbana,True,No
+2025-05-18,18,5,2025,13:55:38,MBL-00361,Otros_Muebles,Baul decorativo,Funcional,898706,760942,,Otono,En_linea,Urbana,False,No
+2025-05-22,22,5,2025,17:54:26,MBL-02477,Salas_Sofas,Sofa 3 puestos moderno,Moderno,435174,239076,1,Invierno,En_linea,Urbana,False,Si
+2025-05-22,22,5,2025,16:52:16,MBL-01251,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,1633767,1402140,9,Invierno,En_linea,Suburbana,False,Si
+2025-05-23,23,5,2025,20:10:19,MBL-00580,Otros_Muebles,Comoda de habitacion,Funcional,664840,583659,6,Primavera,En_linea,Rural,False,Si
+2025-06-03,3,6,2025,11:01:40,MBL-01855,Comedores_Mesas,Mesa auxiliar pequena,Funcional,1854068,1328339,7,Verano,En_linea,Urbana,False,Si
+2025-06-03,3,6,2025,20:58:14,MBL-00154,Salas_Sofas,Sofa reclinable manual,Funcional,1081015,563146,2,Primavera,En_linea,Rural,False,Si
+2025-06-03,3,6,2025,07:40:10,MBL-02171,Otros_Muebles,Comoda de habitacion,Funcional,1435389,926103,,Otono,En_linea,Urbana,True,No
+2025-06-04,4,6,2025,12:07:45,MBL-01917,Salas_Sofas,Sofa reclinable doble,Funcional,1795152,1195890,,Primavera,Tienda_fisica,Rural,True,No
+2025-06-05,5,6,2025,07:21:52,MBL-02237,Sillas,Silla tapizada en tela,Funcional,1806144,1273254,7,Primavera,Tienda_fisica,Rural,True,Si
+2025-06-05,5,6,2025,18:41:01,MBL-02500,Comedores_Mesas,Mesa redonda comedor,Funcional,933652,689898,9,Otono,En_linea,Urbana,False,Si
+2025-06-08,8,6,2025,18:11:45,MBL-02354,Comedores_Mesas,Mesa redonda comedor,Funcional,1772657,1129247,4,Verano,Tienda_fisica,Suburbana,False,Si
+2025-06-09,9,6,2025,14:07:26,MBL-01632,Salas_Sofas,Sofa clasico de madera,Rustico,825629,484773,,Verano,En_linea,Rural,True,No
+2025-06-09,9,6,2025,13:06:34,MBL-00769,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,815747,612928,9,Otono,En_linea,Suburbana,False,Si
+2025-06-11,11,6,2025,08:22:33,MBL-01406,Sillas,Silla escandinava,Moderno,1054336,731296,5,Verano,Tienda_fisica,Suburbana,False,Si
+2025-06-12,12,6,2025,18:34:33,MBL-00612,Comedores_Mesas,Mesa rectangular moderna,Moderno,1638939,978133,,Invierno,Tienda_fisica,Rural,False,No
+2025-06-12,12,6,2025,11:08:39,MBL-02250,Comedores_Mesas,Mesa de comedor en madera,Rustico,406879,334032,9,Verano,En_linea,Suburbana,True,Si
+2025-06-12,12,6,2025,14:38:57,MBL-01096,Comedores_Mesas,Mesa de comedor en vidrio,Funcional,517750,392402,2,Otono,En_linea,Urbana,True,Si
+2025-06-12,12,6,2025,08:13:54,MBL-01299,Sillas,Silla tipo lounge,Moderno,1345574,765645,,Verano,Tienda_fisica,Urbana,True,No
+2025-06-13,13,6,2025,09:38:45,MBL-00619,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,1651162,989625,7,Invierno,En_linea,Rural,True,Si
+2025-06-13,13,6,2025,19:55:37,MBL-01619,Salas_Sofas,Sofa compacto para apartamento,Funcional,1204010,671010,2,Invierno,En_linea,Rural,False,Si
+2025-06-13,13,6,2025,10:59:48,MBL-01371,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,1948511,1282322,4,Otono,Tienda_fisica,Suburbana,True,Si
+2025-06-13,13,6,2025,18:20:01,MBL-02287,Comedores_Mesas,Mesa de centro,Funcional,1948759,1657150,9,Invierno,Tienda_fisica,Rural,True,Si
+2025-06-14,14,6,2025,14:41:03,MBL-01026,Comedores_Mesas,Mesa de comedor en madera,Rustico,1053586,588860,1,Verano,Tienda_fisica,Suburbana,True,Si
+2025-06-14,14,6,2025,08:37:31,MBL-01528,Sillas,Silla ergonomica,Moderno,753122,423651,1,Verano,En_linea,Rural,True,Si
+2025-06-14,14,6,2025,11:36:10,MBL-01275,Sillas,Silla tapizada en tela,Funcional,1064913,813023,,Invierno,Tienda_fisica,Urbana,True,No
+2025-06-14,14,6,2025,09:42:17,MBL-01284,Salas_Sofas,Sofa reclinable doble,Funcional,217588,180733,,Verano,Tienda_fisica,Urbana,False,No
+2025-06-17,17,6,2025,14:00:30,MBL-00555,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,1777976,1356067,,Verano,Tienda_fisica,Suburbana,True,No
+2025-06-19,19,6,2025,12:30:04,MBL-00090,Otros_Muebles,Armario pequeno,Funcional,1049987,824850,,Verano,Tienda_fisica,Suburbana,False,No
+2025-06-19,19,6,2025,13:54:30,MBL-01854,Otros_Muebles,Tocador,Funcional,1723726,1522357,,Primavera,Tienda_fisica,Urbana,True,No
+2025-06-21,21,6,2025,11:14:34,MBL-01593,Salas_Sofas,Sofa tipo escandinavo,Moderno,431110,298074,1,Invierno,En_linea,Suburbana,False,Si
+2025-06-21,21,6,2025,07:03:54,MBL-01778,Comedores_Mesas,Mesa de comedor en vidrio,Funcional,987686,627411,,Invierno,Tienda_fisica,Rural,False,No
+2025-06-22,22,6,2025,18:25:54,MBL-01595,Sillas,Silla Luis XV tapizada,Clasico,1503810,951594,,Otono,Tienda_fisica,Rural,False,No
+2025-06-22,22,6,2025,15:01:14,MBL-01957,Comedores_Mesas,Mesa redonda comedor,Funcional,1356617,1053848,2,Primavera,En_linea,Urbana,True,Si
+2025-06-22,22,6,2025,12:04:16,MBL-01314,Salas_Sofas,Sofa 3 puestos moderno,Moderno,1671136,1245979,1,Otono,Tienda_fisica,Urbana,True,Si
+2025-06-22,22,6,2025,16:08:58,MBL-00295,Sillas,Silla Isabelina clasica,Clasico,428709,289292,,Primavera,Tienda_fisica,Suburbana,False,No
+2025-06-23,23,6,2025,19:57:48,MBL-00775,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,1635132,1364431,1,Primavera,Tienda_fisica,Urbana,False,Si
+2025-06-24,24,6,2025,13:45:46,MBL-02065,Comedores_Mesas,Mesa de comedor en vidrio,Funcional,293522,173892,5,Primavera,En_linea,Urbana,True,Si
+2025-06-24,24,6,2025,07:42:06,MBL-02011,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,260504,148426,,Invierno,En_linea,Rural,True,No
+2025-06-27,27,6,2025,15:52:59,MBL-02111,Sillas,Silla ergonomica,Moderno,453281,288149,8,Otono,En_linea,Suburbana,False,Si
+2025-07-01,1,7,2025,07:12:55,MBL-02376,Sillas,Silla tapizada en tela,Funcional,695686,526716,3,Verano,Tienda_fisica,Urbana,True,Si
+2025-07-01,1,7,2025,11:04:14,MBL-01229,Salas_Sofas,Sofa tipo escandinavo,Moderno,1971160,1113935,4,Primavera,En_linea,Suburbana,True,Si
+2025-07-01,1,7,2025,11:12:35,MBL-00086,Otros_Muebles,Mueble para TV,Funcional,785330,588930,1,Verano,En_linea,Urbana,False,Si
+2025-07-04,4,7,2025,11:10:50,MBL-01053,Comedores_Mesas,Mesa de comedor en madera,Rustico,1890322,1384244,3,Otono,Tienda_fisica,Rural,False,Si
+2025-07-05,5,7,2025,14:28:40,MBL-02045,Sillas,Silla de madera tallada clasica,Clasico,1748251,1154065,5,Invierno,Tienda_fisica,Suburbana,False,Si
+2025-07-05,5,7,2025,16:03:07,MBL-00370,Comedores_Mesas,Mesa de centro,Funcional,324850,208301,1,Verano,Tienda_fisica,Urbana,True,Si
+2025-07-05,5,7,2025,13:48:27,MBL-01017,Salas_Sofas,Sofa tapizado en tela,Funcional,525036,280391,,Verano,Tienda_fisica,Rural,True,No
+2025-07-06,6,7,2025,13:32:45,MBL-00249,Sillas,Silla industrial metal-madera,Moderno,1934516,1594911,4,Otono,En_linea,Urbana,False,Si
+2025-07-07,7,7,2025,07:24:46,MBL-00284,Comedores_Mesas,Mesa de comedor 6 puestos,Funcional,369167,301705,,Invierno,En_linea,Urbana,False,No
+2025-07-08,8,7,2025,09:32:14,MBL-02111,Sillas,Silla ergonomica,Moderno,453281,288149,,Otono,En_linea,Suburbana,False,No
+2025-07-08,8,7,2025,18:47:31,MBL-00810,Otros_Muebles,Baul decorativo,Funcional,403828,276903,,Verano,Tienda_fisica,Urbana,False,No
+2025-07-09,9,7,2025,16:31:35,MBL-00932,Comedores_Mesas,Mesa de comedor en madera,Rustico,1702874,1526238,7,Otono,En_linea,Suburbana,True,Si
+2025-07-09,9,7,2025,15:16:48,MBL-02011,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,260504,148426,4,Invierno,En_linea,Rural,False,Si
+2025-07-09,9,7,2025,17:51:13,MBL-00142,Comedores_Mesas,Mesa redonda comedor,Funcional,653208,354134,2,Primavera,En_linea,Suburbana,False,Si
+2025-07-10,10,7,2025,11:39:59,MBL-01935,Comedores_Mesas,Mesa extensible,Funcional,1417642,750066,1,Otono,Tienda_fisica,Rural,True,Si
+2025-07-11,11,7,2025,16:39:07,MBL-01778,Comedores_Mesas,Mesa de comedor en vidrio,Funcional,987686,627411,,Invierno,Tienda_fisica,Rural,False,No
+2025-07-12,12,7,2025,14:36:28,MBL-01154,Salas_Sofas,Sofa 3 puestos moderno,Moderno,1424253,809379,1,Verano,Tienda_fisica,Rural,True,Si
+2025-07-12,12,7,2025,18:06:56,MBL-01990,Otros_Muebles,Biblioteca de madera,Rustico,1513115,1097851,3,Verano,Tienda_fisica,Suburbana,False,Si
+2025-07-13,13,7,2025,18:50:23,MBL-00790,Comedores_Mesas,Mesa rectangular moderna,Moderno,1905110,1107610,,Invierno,En_linea,Urbana,True,No
+2025-07-13,13,7,2025,09:18:16,MBL-02069,Comedores_Mesas,Mesa de comedor 6 puestos,Funcional,496471,275666,5,Otono,Tienda_fisica,Rural,False,Si
+2025-07-14,14,7,2025,07:06:53,MBL-01863,Salas_Sofas,Sofa compacto para apartamento,Funcional,519372,418342,2,Primavera,Tienda_fisica,Suburbana,False,Si
+2025-07-14,14,7,2025,16:34:59,MBL-00799,Otros_Muebles,Tocador,Funcional,1453971,945354,9,Otono,Tienda_fisica,Urbana,True,Si
+2025-07-14,14,7,2025,07:53:23,MBL-00952,Sillas,Silla minimalista,Moderno,1397066,1075621,,Primavera,Tienda_fisica,Suburbana,False,No
+2025-07-14,14,7,2025,19:56:54,MBL-01571,Sillas,Silla plastica moderna,Moderno,1255895,790877,6,Primavera,Tienda_fisica,Rural,False,Si
+2025-07-15,15,7,2025,14:48:53,MBL-00909,Otros_Muebles,Estanteria moderna,Moderno,666962,397909,6,Verano,Tienda_fisica,Rural,True,Si
+2025-07-15,15,7,2025,19:40:59,MBL-02475,Comedores_Mesas,Mesa de comedor en madera,Rustico,1160096,697066,3,Verano,Tienda_fisica,Urbana,False,Si
+2025-07-16,16,7,2025,09:50:01,MBL-00919,Sillas,Silla escandinava,Moderno,1574490,933369,7,Verano,En_linea,Suburbana,False,Si
+2025-07-17,17,7,2025,16:30:39,MBL-01928,Otros_Muebles,Escritorio sencillo,Funcional,1065751,574212,,Verano,Tienda_fisica,Urbana,False,No
+2025-07-17,17,7,2025,19:17:45,MBL-02260,Sillas,Silla plastica moderna,Moderno,982273,879661,2,Verano,En_linea,Suburbana,False,Si
+2025-07-18,18,7,2025,10:20:42,MBL-01388,Sillas,Silla escandinava,Moderno,435573,328494,,Verano,Tienda_fisica,Rural,False,No
+2025-07-20,20,7,2025,18:05:24,MBL-00641,Comedores_Mesas,Mesa extensible,Funcional,236128,153116,,Invierno,En_linea,Rural,True,No
+2025-07-21,21,7,2025,20:40:57,MBL-01436,Sillas,Silla antigua restaurada,Clasico,253952,182486,,Otono,En_linea,Suburbana,True,No
+2025-07-22,22,7,2025,19:41:01,MBL-01952,Otros_Muebles,Mueble para TV,Funcional,597102,436687,,Primavera,En_linea,Urbana,False,No
+2025-07-24,24,7,2025,07:30:25,MBL-00310,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,687498,541290,,Otono,Tienda_fisica,Rural,False,No
+2025-07-25,25,7,2025,16:47:59,MBL-01290,Sillas,Silla de escritorio basica,Funcional,341441,304643,,Primavera,Tienda_fisica,Suburbana,True,No
+2025-07-28,28,7,2025,13:07:50,MBL-00106,Sillas,Silla tipo lounge,Moderno,648726,456996,,Otono,Tienda_fisica,Rural,False,No
+2025-07-31,31,7,2025,09:39:39,MBL-00953,Salas_Sofas,Sofa 2 puestos compacto,Funcional,515668,397587,,Verano,Tienda_fisica,Rural,True,No
+2025-08-01,1,8,2025,10:37:53,MBL-01283,Salas_Sofas,Sofa con chaise longue,Funcional,1207368,608905,3,Primavera,Tienda_fisica,Urbana,True,Si
+2025-08-01,1,8,2025,11:16:31,MBL-01601,Otros_Muebles,Baul decorativo,Funcional,545361,410412,,Invierno,En_linea,Rural,True,No
+2025-08-01,1,8,2025,17:49:21,MBL-02165,Comedores_Mesas,Mesa de centro,Funcional,1048317,872016,9,Otono,En_linea,Rural,True,Si
+2025-08-02,2,8,2025,08:37:32,MBL-01080,Salas_Sofas,Sofa en L pequeno,Funcional,1909930,1331274,5,Invierno,En_linea,Suburbana,True,Si
+2025-08-02,2,8,2025,08:44:33,MBL-01346,Sillas,Silla giratoria,Funcional,965888,736551,2,Verano,Tienda_fisica,Rural,True,Si
+2025-08-02,2,8,2025,10:50:54,MBL-00612,Comedores_Mesas,Mesa rectangular moderna,Moderno,1638939,978133,7,Invierno,Tienda_fisica,Rural,True,Si
+2025-08-03,3,8,2025,09:35:05,MBL-00353,Sillas,Silla de escritorio basica,Funcional,1385649,799016,7,Invierno,Tienda_fisica,Urbana,False,Si
+2025-08-04,4,8,2025,17:01:12,MBL-01245,Comedores_Mesas,Mesa de comedor en madera,Rustico,1569843,789241,7,Primavera,En_linea,Urbana,True,Si
+2025-08-05,5,8,2025,07:54:27,MBL-00808,Comedores_Mesas,Mesa de comedor 6 puestos,Funcional,1866023,984300,5,Otono,En_linea,Suburbana,False,Si
+2025-08-06,6,8,2025,13:36:33,MBL-01158,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,1785567,1257454,,Primavera,En_linea,Rural,True,No
+2025-08-07,7,8,2025,12:52:51,MBL-00792,Sillas,Silla plastica moderna,Moderno,1255214,1068112,4,Primavera,En_linea,Urbana,False,Si
+2025-08-07,7,8,2025,09:34:36,MBL-01313,Otros_Muebles,Zapatero,Funcional,1185666,700265,9,Primavera,Tienda_fisica,Urbana,True,Si
+2025-08-09,9,8,2025,08:21:05,MBL-02287,Comedores_Mesas,Mesa de centro,Funcional,1948759,1657150,,Invierno,Tienda_fisica,Rural,True,No
+2025-08-09,9,8,2025,17:28:30,MBL-01478,Otros_Muebles,Baul decorativo,Funcional,1572113,1131839,3,Verano,En_linea,Suburbana,False,Si
+2025-08-09,9,8,2025,15:31:15,MBL-01092,Comedores_Mesas,Mesa rectangular moderna,Moderno,1369364,780807,1,Primavera,Tienda_fisica,Urbana,False,Si
+2025-08-10,10,8,2025,14:26:55,MBL-01208,Comedores_Mesas,Mesa redonda comedor,Funcional,1002625,612590,8,Otono,En_linea,Rural,True,Si
+2025-09-01,1,9,2025,13:57:25,MBL-00780,Salas_Sofas,Sofa clasico de madera,Rustico,1354066,1105762,3,Invierno,Tienda_fisica,Urbana,True,Si
+2025-09-01,1,9,2025,17:23:28,MBL-00746,Sillas,Silla ergonomica,Moderno,1819234,1034558,3,Invierno,Tienda_fisica,Rural,True,Si
+2025-09-01,1,9,2025,08:29:48,MBL-00880,Sillas,Silla de escritorio basica,Funcional,599550,467397,2,Primavera,En_linea,Urbana,False,Si
+2025-09-02,2,9,2025,09:33:50,MBL-01732,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,1323013,955990,1,Verano,En_linea,Rural,True,Si
+2025-09-02,2,9,2025,07:15:14,MBL-00501,Salas_Sofas,Sofa tapizado en tela,Funcional,1456691,1120314,,Verano,Tienda_fisica,Rural,True,No
+2025-09-02,2,9,2025,17:07:28,MBL-01695,Sillas,Silla tipo bar alta,Funcional,861562,644163,,Otono,En_linea,Rural,False,No
+2025-09-02,2,9,2025,15:16:21,MBL-01082,Comedores_Mesas,Mesa de centro,Funcional,360940,301490,8,Verano,Tienda_fisica,Rural,False,Si
+2025-09-03,3,9,2025,13:14:48,MBL-00563,Comedores_Mesas,Mesa auxiliar pequena,Funcional,445469,329477,7,Primavera,En_linea,Urbana,False,Si
+2025-09-03,3,9,2025,09:25:32,MBL-00181,Comedores_Mesas,Mesa de centro,Funcional,813919,494079,2,Invierno,En_linea,Rural,False,Si
+2025-09-03,3,9,2025,07:36:36,MBL-01103,Sillas,Silla tipo puff,Funcional,1790815,1028121,,Primavera,En_linea,Rural,False,No
+2025-09-03,3,9,2025,11:04:16,MBL-00589,Comedores_Mesas,Mesa de comedor 6 puestos,Funcional,430483,315617,6,Primavera,En_linea,Rural,True,Si
+2025-09-04,4,9,2025,08:20:09,MBL-02443,Sillas,Silla tapizada en cuero sintetico,Funcional,1571423,1319035,6,Otono,En_linea,Urbana,False,Si
+2025-09-04,4,9,2025,10:53:07,MBL-01201,Comedores_Mesas,Mesa redonda comedor,Funcional,1564874,1165182,7,Verano,Tienda_fisica,Urbana,True,Si
+2025-09-05,5,9,2025,08:59:54,MBL-01812,Salas_Sofas,Sofa con chaise longue,Funcional,1575871,1381018,,Otono,En_linea,Rural,False,No
+2025-09-05,5,9,2025,12:08:26,MBL-01984,Salas_Sofas,Sofa 2 puestos compacto,Funcional,1069344,778605,3,Otono,Tienda_fisica,Rural,False,Si
+2025-09-05,5,9,2025,10:17:55,MBL-01297,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,501469,357505,,Invierno,En_linea,Urbana,False,No
+2025-09-06,6,9,2025,16:38:17,MBL-01792,Salas_Sofas,Sofa en L pequeno,Funcional,1527381,812127,3,Invierno,En_linea,Urbana,False,Si
+2025-09-06,6,9,2025,11:19:48,MBL-00629,Comedores_Mesas,Mesa redonda comedor,Funcional,266030,234265,2,Verano,En_linea,Rural,True,Si
+2025-09-06,6,9,2025,08:19:16,MBL-02137,Otros_Muebles,Estanteria moderna,Moderno,342932,216571,3,Invierno,Tienda_fisica,Suburbana,True,Si
+2025-09-06,6,9,2025,07:12:42,MBL-01447,Otros_Muebles,Baul decorativo,Funcional,1446727,1106294,2,Primavera,En_linea,Suburbana,True,Si
+2025-09-07,7,9,2025,11:24:33,MBL-00669,Otros_Muebles,Estanteria moderna,Moderno,535821,431752,4,Invierno,Tienda_fisica,Urbana,True,Si
+2025-09-08,8,9,2025,13:36:19,MBL-00387,Salas_Sofas,Sofa tapizado en tela,Funcional,707662,497322,1,Invierno,Tienda_fisica,Urbana,False,Si
+2025-09-09,9,9,2025,14:11:28,MBL-02419,Sillas,Silla de comedor moderna,Moderno,255720,205581,,Primavera,En_linea,Suburbana,True,No
+2025-09-23,23,9,2025,11:04:03,MBL-00169,Salas_Sofas,Sofa en L pequeno,Funcional,273395,217469,9,Primavera,En_linea,Urbana,False,Si
+2025-10-01,1,10,2025,07:15:44,MBL-00325,Salas_Sofas,Sofa clasico de madera,Rustico,1918758,1206261,7,Invierno,Tienda_fisica,Suburbana,True,Si
+2025-10-01,1,10,2025,18:30:27,MBL-02254,Sillas,Silla giratoria,Funcional,1692716,1190923,3,Otono,En_linea,Suburbana,True,Si
+2025-10-01,1,10,2025,19:27:54,MBL-00570,Sillas,Silla de escritorio basica,Funcional,826860,637022,,Primavera,En_linea,Urbana,True,No
+2025-10-03,3,10,2025,19:44:06,MBL-02067,Otros_Muebles,Armario pequeno,Funcional,562455,338866,4,Otono,Tienda_fisica,Urbana,False,Si
+2025-10-03,3,10,2025,19:10:53,MBL-01351,Salas_Sofas,Sofa minimalista,Moderno,1760657,1174476,8,Verano,Tienda_fisica,Rural,True,Si
+2025-10-03,3,10,2025,10:12:40,MBL-00298,Comedores_Mesas,Mesa auxiliar pequena,Funcional,588478,440733,9,Primavera,Tienda_fisica,Suburbana,False,Si
+2025-10-04,4,10,2025,17:05:24,MBL-01909,Sillas,Silla tipo puff,Funcional,788477,514762,7,Otono,En_linea,Rural,False,Si
+2025-10-04,4,10,2025,20:41:55,MBL-02237,Sillas,Silla tapizada en tela,Funcional,1806144,1273254,7,Primavera,Tienda_fisica,Rural,False,Si
+2025-10-04,4,10,2025,18:37:12,MBL-01272,Salas_Sofas,Sofa modular 3 piezas,Funcional,1748220,1505157,9,Invierno,Tienda_fisica,Suburbana,False,Si
+2025-10-04,4,10,2025,20:03:12,MBL-01742,Salas_Sofas,Sofa 2 puestos compacto,Funcional,1520506,1001063,6,Primavera,Tienda_fisica,Suburbana,True,Si
+2025-10-05,5,10,2025,17:26:25,MBL-02044,Sillas,Silla capitone clasica,Clasico,406584,249364,9,Verano,Tienda_fisica,Urbana,False,Si
+2025-10-05,5,10,2025,13:42:15,MBL-01562,Comedores_Mesas,Mesa rectangular moderna,Moderno,626367,365878,7,Primavera,Tienda_fisica,Suburbana,True,Si
+2025-10-05,5,10,2025,12:53:42,MBL-02246,Comedores_Mesas,Mesa de comedor 6 puestos,Funcional,1138602,593818,9,Primavera,En_linea,Suburbana,False,Si
+2025-10-07,7,10,2025,09:56:35,MBL-00006,Comedores_Mesas,Mesa de noche,Funcional,480790,261408,8,Otono,Tienda_fisica,Urbana,False,Si
+2025-10-07,7,10,2025,11:31:59,MBL-00064,Otros_Muebles,Tocador,Funcional,842156,445636,,Verano,En_linea,Suburbana,False,No
+2025-10-08,8,10,2025,14:06:22,MBL-02214,Comedores_Mesas,Mesa redonda comedor,Funcional,1933059,1548082,,Primavera,Tienda_fisica,Suburbana,True,No
+2025-10-08,8,10,2025,18:00:07,MBL-01806,Salas_Sofas,Sofa tapizado en tela,Funcional,1594376,848327,6,Primavera,Tienda_fisica,Suburbana,True,Si
+2025-10-08,8,10,2025,11:16:52,MBL-01850,Sillas,Poltrona moderna,Moderno,1362459,1025365,1,Invierno,En_linea,Rural,False,Si
+2025-10-09,9,10,2025,19:19:22,MBL-01302,Comedores_Mesas,Mesa redonda comedor,Funcional,1885182,1650149,1,Invierno,En_linea,Urbana,True,Si
+2025-10-09,9,10,2025,13:14:25,MBL-00720,Otros_Muebles,Baul decorativo,Funcional,1515561,1201780,,Otono,En_linea,Suburbana,False,No
+2025-10-09,9,10,2025,16:48:58,MBL-01967,Sillas,Poltrona moderna,Moderno,532057,294336,,Invierno,En_linea,Urbana,False,No
+2025-10-09,9,10,2025,19:53:40,MBL-00521,Otros_Muebles,Banco de madera,Rustico,1269435,779818,8,Primavera,Tienda_fisica,Suburbana,True,Si
+2025-10-10,10,10,2025,17:58:44,MBL-00161,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,862010,593849,,Verano,Tienda_fisica,Rural,False,No
+2025-10-11,11,10,2025,15:23:53,MBL-01942,Salas_Sofas,Sofa con chaise longue,Funcional,801629,667155,,Primavera,Tienda_fisica,Suburbana,True,No
+2025-10-14,14,10,2025,13:16:34,MBL-01478,Otros_Muebles,Baul decorativo,Funcional,1572113,1131839,3,Verano,En_linea,Suburbana,False,Si
+2025-10-15,15,10,2025,17:36:01,MBL-01112,Salas_Sofas,Sofa con chaise longue,Funcional,603993,336545,,Primavera,En_linea,Rural,False,No
+2025-10-16,16,10,2025,07:04:17,MBL-01844,Otros_Muebles,Baul decorativo,Funcional,1303291,1082431,7,Otono,En_linea,Rural,True,Si
+2025-10-19,19,10,2025,09:02:16,MBL-02358,Salas_Sofas,Sofa cama sencillo,Funcional,319599,279721,,Primavera,En_linea,Urbana,False,No
+2025-10-20,20,10,2025,15:22:35,MBL-00291,Otros_Muebles,Banco de madera,Rustico,254900,200018,,Otono,Tienda_fisica,Suburbana,True,No
+2025-10-21,21,10,2025,11:04:19,MBL-00101,Comedores_Mesas,Mesa de centro,Funcional,256573,192897,3,Verano,En_linea,Urbana,True,Si
+2025-11-01,1,11,2025,08:04:38,MBL-02171,Otros_Muebles,Comoda de habitacion,Funcional,1435389,926103,4,Otono,En_linea,Urbana,False,Si
+2025-11-01,1,11,2025,18:50:10,MBL-00504,Salas_Sofas,Sofa cama sencillo,Funcional,1664831,1248539,,Otono,En_linea,Urbana,False,No
+2025-11-02,2,11,2025,20:33:59,MBL-00229,Comedores_Mesas,Mesa rectangular moderna,Moderno,1805684,1080957,7,Otono,Tienda_fisica,Rural,True,Si
+2025-11-02,2,11,2025,13:47:19,MBL-01727,Salas_Sofas,Sofa en L pequeno,Funcional,1116960,721477,,Invierno,En_linea,Urbana,True,No
+2025-11-02,2,11,2025,12:44:35,MBL-00611,Otros_Muebles,Zapatero,Funcional,270762,204446,,Verano,En_linea,Urbana,True,No
+2025-11-02,2,11,2025,20:48:07,MBL-02375,Salas_Sofas,Sofa modular 3 piezas,Funcional,1411340,874973,4,Verano,Tienda_fisica,Rural,False,Si
+2025-11-03,3,11,2025,12:08:49,MBL-01409,Salas_Sofas,Sofa clasico de madera,Rustico,1253638,914174,3,Primavera,En_linea,Rural,False,Si
+2025-11-03,3,11,2025,17:49:54,MBL-00395,Otros_Muebles,Mueble para TV,Funcional,813446,456049,5,Invierno,En_linea,Rural,False,Si
+2025-11-03,3,11,2025,12:29:05,MBL-00154,Salas_Sofas,Sofa reclinable manual,Funcional,1081015,563146,2,Primavera,En_linea,Rural,True,Si
+2025-11-04,4,11,2025,07:55:49,MBL-00749,Otros_Muebles,Tocador,Funcional,1831650,1553625,7,Invierno,En_linea,Suburbana,False,Si
+2025-11-04,4,11,2025,10:21:56,MBL-01156,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,1554890,904603,4,Invierno,Tienda_fisica,Rural,False,Si
+2025-11-04,4,11,2025,10:28:04,MBL-00109,Otros_Muebles,Mueble para TV,Funcional,611837,478940,,Primavera,En_linea,Rural,False,No
+2025-11-05,5,11,2025,20:25:40,MBL-00323,Comedores_Mesas,Mesa de comedor en madera,Rustico,1388355,1046467,1,Invierno,Tienda_fisica,Urbana,False,Si
+2025-11-05,5,11,2025,11:31:47,MBL-00994,Otros_Muebles,Biblioteca de madera,Rustico,1262415,1077050,3,Invierno,Tienda_fisica,Urbana,False,Si
+2025-11-06,6,11,2025,15:21:05,MBL-00813,Comedores_Mesas,Mesa de noche,Funcional,424393,332514,8,Otono,En_linea,Rural,False,Si
+2025-11-06,6,11,2025,07:50:42,MBL-01449,Comedores_Mesas,Mesa rectangular moderna,Moderno,1900306,1074067,,Otono,Tienda_fisica,Rural,False,No
+2025-11-06,6,11,2025,07:55:33,MBL-02193,Comedores_Mesas,Mesa extensible,Funcional,1407318,897358,4,Invierno,En_linea,Suburbana,True,Si
+2025-11-07,7,11,2025,20:09:26,MBL-00271,Salas_Sofas,Sofa 3 puestos moderno,Moderno,1656850,878952,,Otono,Tienda_fisica,Rural,False,No
+2025-11-08,8,11,2025,08:32:37,MBL-00616,Sillas,Poltrona moderna,Moderno,1857570,1580770,7,Primavera,En_linea,Urbana,False,Si
+2025-11-09,9,11,2025,18:31:18,MBL-00974,Sillas,Silla capitone clasica,Clasico,586893,457692,5,Verano,Tienda_fisica,Suburbana,False,Si
+2025-12-01,1,12,2025,15:09:47,MBL-01016,Comedores_Mesas,Mesa de comedor 6 puestos,Funcional,1865447,1632613,4,Otono,En_linea,Rural,True,Si
+2025-12-01,1,12,2025,14:24:41,MBL-02421,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,488045,429882,1,Invierno,Tienda_fisica,Rural,False,Si
+2025-12-01,1,12,2025,12:55:50,MBL-00501,Salas_Sofas,Sofa tapizado en tela,Funcional,1456691,1120314,,Verano,Tienda_fisica,Rural,True,No
+2025-12-01,1,12,2025,12:37:02,MBL-01086,Otros_Muebles,Tocador,Funcional,1041323,657380,7,Primavera,En_linea,Rural,True,Si
+2025-12-02,2,12,2025,07:56:09,MBL-01783,Salas_Sofas,Sofa 2 puestos compacto,Funcional,1030659,601423,6,Primavera,En_linea,Rural,False,Si
+2025-12-02,2,12,2025,19:17:28,MBL-00376,Otros_Muebles,Biblioteca de madera,Rustico,774156,534581,5,Verano,Tienda_fisica,Urbana,True,Si
+2025-12-03,3,12,2025,18:11:42,MBL-02106,Otros_Muebles,Escritorio sencillo,Funcional,770171,661421,1,Primavera,Tienda_fisica,Suburbana,False,Si
+2025-12-03,3,12,2025,11:13:05,MBL-01602,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,782069,524424,,Invierno,Tienda_fisica,Suburbana,False,No
+2025-12-03,3,12,2025,07:10:00,MBL-00032,Comedores_Mesas,Mesa de noche,Funcional,506943,421467,5,Verano,En_linea,Rural,True,Si
+2025-12-03,3,12,2025,07:33:16,MBL-02054,Comedores_Mesas,Mesa auxiliar pequena,Funcional,1902257,1625418,1,Otono,En_linea,Suburbana,True,Si
+2025-12-04,4,12,2025,12:41:41,MBL-02457,Sillas,Silla giratoria,Funcional,999279,642329,,Primavera,En_linea,Urbana,False,No
+2025-12-04,4,12,2025,14:18:39,MBL-01044,Comedores_Mesas,Mesa rectangular moderna,Moderno,1326604,845124,,Verano,En_linea,Urbana,True,No
+2025-12-04,4,12,2025,11:17:45,MBL-00458,Comedores_Mesas,Mesa de comedor en vidrio,Funcional,1043589,881495,,Invierno,Tienda_fisica,Rural,False,No
+2025-12-04,4,12,2025,08:04:47,MBL-01315,Salas_Sofas,Sofa 3 puestos moderno,Moderno,1014173,609663,5,Verano,Tienda_fisica,Suburbana,True,Si
+2025-12-05,5,12,2025,10:37:32,MBL-01753,Comedores_Mesas,Mesa de centro,Funcional,221817,141014,4,Verano,En_linea,Rural,True,Si
+2025-12-07,7,12,2025,14:10:08,MBL-01585,Salas_Sofas,Sofa reclinable manual,Funcional,1978014,1162055,2,Primavera,En_linea,Urbana,False,Si
+2025-12-07,7,12,2025,14:18:20,MBL-00516,Comedores_Mesas,Mesa de comedor 6 puestos,Funcional,247461,156796,,Verano,En_linea,Rural,False,No
+2025-12-07,7,12,2025,16:44:09,MBL-00020,Otros_Muebles,Escritorio sencillo,Funcional,724212,571464,9,Verano,En_linea,Rural,False,Si
+2025-12-09,9,12,2025,08:26:20,MBL-01943,Comedores_Mesas,Mesa de comedor en vidrio,Funcional,1612815,951340,5,Invierno,Tienda_fisica,Urbana,False,Si
+2025-12-09,9,12,2025,19:15:42,MBL-01024,Otros_Muebles,Zapatero,Funcional,1947905,1052631,6,Primavera,Tienda_fisica,Rural,True,Si
+2025-12-09,9,12,2025,18:22:55,MBL-00600,Otros_Muebles,Escritorio sencillo,Funcional,273564,184227,9,Otono,Tienda_fisica,Suburbana,True,Si
+2025-12-09,9,12,2025,16:49:52,MBL-01396,Comedores_Mesas,Mesa de comedor 6 puestos,Funcional,1691990,1403994,9,Verano,En_linea,Rural,False,Si
+2025-12-12,12,12,2025,19:29:36,MBL-00457,Sillas,Silla de madera tallada clasica,Clasico,220437,174496,3,Invierno,Tienda_fisica,Suburbana,False,Si
+2026-01-02,2,1,2026,13:24:13,MBL-02188,Salas_Sofas,Sofa reclinable manual,Funcional,1578917,796226,7,Otono,Tienda_fisica,Urbana,True,Si
+2026-01-02,2,1,2026,07:47:10,MBL-02105,Comedores_Mesas,Mesa rectangular moderna,Moderno,1627870,1303129,9,Primavera,Tienda_fisica,Urbana,False,Si
+2026-01-02,2,1,2026,13:20:33,MBL-00628,Salas_Sofas,Sofa 3 puestos moderno,Moderno,1545448,822889,2,Invierno,Tienda_fisica,Suburbana,False,Si
+2026-01-02,2,1,2026,20:29:35,MBL-02095,Comedores_Mesas,Mesa de centro,Funcional,716848,480996,7,Otono,Tienda_fisica,Suburbana,False,Si
+2026-01-03,3,1,2026,09:06:51,MBL-01991,Salas_Sofas,Sofa 3 puestos moderno,Moderno,1577923,953799,7,Invierno,Tienda_fisica,Urbana,True,Si
+2026-01-03,3,1,2026,08:37:36,MBL-01717,Sillas,Silla industrial metal-madera,Moderno,304005,157059,4,Primavera,Tienda_fisica,Urbana,False,Si
+2026-01-03,3,1,2026,19:39:53,MBL-01898,Comedores_Mesas,Mesa de comedor en madera,Rustico,538445,285847,1,Primavera,En_linea,Rural,True,Si
+2026-01-03,3,1,2026,07:57:34,MBL-00364,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,1182110,866072,9,Primavera,Tienda_fisica,Rural,False,Si
+2026-01-04,4,1,2026,11:00:18,MBL-01401,Sillas,Silla plegable,Funcional,500675,336715,7,Otono,Tienda_fisica,Suburbana,False,Si
+2026-01-04,4,1,2026,19:04:22,MBL-01795,Sillas,Silla vintage respaldo ovalado,Clasico,275011,181102,,Primavera,En_linea,Urbana,False,No
+2026-01-04,4,1,2026,17:08:36,MBL-00846,Sillas,Silla barroca tallada,Clasico,946323,744339,,Otono,Tienda_fisica,Urbana,False,No
+2026-01-07,7,1,2026,19:55:39,MBL-02161,Otros_Muebles,Armario pequeno,Funcional,1372066,966545,,Verano,En_linea,Suburbana,False,No
+2026-01-07,7,1,2026,20:18:00,MBL-01227,Otros_Muebles,Armario pequeno,Funcional,915670,480473,5,Primavera,En_linea,Rural,False,Si
+2026-01-08,8,1,2026,15:56:59,MBL-01313,Otros_Muebles,Zapatero,Funcional,1185666,700265,9,Primavera,Tienda_fisica,Urbana,False,Si
+2026-01-08,8,1,2026,20:34:39,MBL-01490,Otros_Muebles,Armario pequeno,Funcional,1007649,854763,2,Otono,Tienda_fisica,Suburbana,True,Si
+2026-01-08,8,1,2026,18:08:21,MBL-00355,Sillas,Silla plegable,Funcional,327024,176829,1,Otono,Tienda_fisica,Suburbana,False,Si
+2026-01-08,8,1,2026,17:10:28,MBL-01324,Comedores_Mesas,Mesa auxiliar pequena,Funcional,594585,375345,3,Invierno,Tienda_fisica,Urbana,True,Si
+2026-01-13,13,1,2026,16:05:13,MBL-01785,Sillas,Silla minimalista,Moderno,1386837,999835,1,Verano,En_linea,Rural,False,Si
+2026-02-01,1,2,2026,08:07:31,MBL-00096,Sillas,Silla giratoria,Funcional,1088832,882105,7,Invierno,En_linea,Urbana,False,Si
+2026-02-01,1,2,2026,08:30:46,MBL-01705,Sillas,Silla plegable,Funcional,991121,538395,8,Verano,Tienda_fisica,Urbana,True,Si
+2026-02-01,1,2,2026,07:22:58,MBL-02147,Salas_Sofas,Sofa 3 puestos moderno,Moderno,1026677,791660,1,Verano,Tienda_fisica,Urbana,False,Si
+2026-02-01,1,2,2026,17:04:42,MBL-02487,Otros_Muebles,Tocador,Funcional,1070133,846739,5,Verano,Tienda_fisica,Suburbana,True,Si
+2026-02-02,2,2,2026,15:28:35,MBL-02430,Sillas,Poltrona moderna,Moderno,1799127,1561072,7,Invierno,Tienda_fisica,Rural,True,Si
+2026-02-03,3,2,2026,07:47:50,MBL-00951,Comedores_Mesas,Mesa redonda comedor,Funcional,1280930,873474,7,Invierno,En_linea,Urbana,False,Si
+2026-02-03,3,2,2026,17:16:47,MBL-00550,Otros_Muebles,Armario pequeno,Funcional,1590173,963185,2,Otono,Tienda_fisica,Rural,True,Si
+2026-02-03,3,2,2026,13:44:00,MBL-02496,Sillas,Silla ergonomica,Moderno,1086186,932989,,Otono,Tienda_fisica,Suburbana,False,No
+2026-02-03,3,2,2026,18:06:04,MBL-02136,Sillas,Silla ergonomica,Moderno,1802464,1587890,8,Invierno,En_linea,Suburbana,True,Si
+2026-02-05,5,2,2026,08:50:37,MBL-00904,Comedores_Mesas,Mesa redonda comedor,Funcional,1249475,787988,4,Invierno,En_linea,Suburbana,True,Si
+2026-02-05,5,2,2026,19:17:16,MBL-00149,Comedores_Mesas,Mesa de comedor en vidrio,Funcional,292662,196988,4,Verano,En_linea,Urbana,False,Si
+2026-02-05,5,2,2026,13:16:26,MBL-00446,Otros_Muebles,Escritorio sencillo,Funcional,1905047,1030643,,Primavera,En_linea,Suburbana,False,No
+2026-02-06,6,2,2026,08:04:48,MBL-01621,Sillas,Silla tapizada en cuero sintetico,Funcional,1037370,640411,,Invierno,En_linea,Rural,True,No
+2026-02-08,8,2,2026,14:17:27,MBL-01578,Comedores_Mesas,Mesa auxiliar pequena,Funcional,1355549,827385,,Otono,En_linea,Suburbana,True,No
+2026-02-09,9,2,2026,13:54:08,MBL-00918,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,1907216,1452797,4,Invierno,En_linea,Suburbana,True,Si
+2026-02-09,9,2,2026,15:18:42,MBL-02340,Otros_Muebles,Mueble para TV,Funcional,954106,581618,6,Otono,Tienda_fisica,Rural,True,Si
+2026-02-09,9,2,2026,16:58:41,MBL-01217,Comedores_Mesas,Mesa de comedor en madera,Rustico,348286,221506,4,Invierno,Tienda_fisica,Urbana,True,Si
+2026-02-10,10,2,2026,16:37:46,MBL-02231,Comedores_Mesas,Mesa de comedor en madera,Rustico,1537748,842909,,Invierno,Tienda_fisica,Rural,False,No
+2026-02-10,10,2,2026,10:20:18,MBL-00402,Comedores_Mesas,Mesa de centro,Funcional,1824595,1471023,3,Otono,Tienda_fisica,Urbana,True,Si
+2026-02-10,10,2,2026,15:35:29,MBL-01572,Comedores_Mesas,Mesa redonda comedor,Funcional,502426,387166,5,Invierno,Tienda_fisica,Urbana,False,Si
+2026-02-10,10,2,2026,13:17:10,MBL-00425,Comedores_Mesas,Mesa rectangular moderna,Moderno,303606,196851,7,Primavera,En_linea,Urbana,False,Si
+2026-02-13,13,2,2026,15:04:28,MBL-02014,Comedores_Mesas,Mesa de comedor en vidrio,Funcional,450642,338104,7,Invierno,Tienda_fisica,Rural,True,Si
+2026-02-13,13,2,2026,13:30:55,MBL-00286,Comedores_Mesas,Mesa de comedor en vidrio,Funcional,264696,157968,7,Primavera,Tienda_fisica,Suburbana,False,Si
+2026-02-13,13,2,2026,07:06:22,MBL-00988,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,982689,511780,,Primavera,Tienda_fisica,Rural,False,No
+2026-02-13,13,2,2026,12:23:51,MBL-02421,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,488045,429882,1,Invierno,Tienda_fisica,Rural,True,Si
+2026-02-14,14,2,2026,13:54:11,MBL-00286,Comedores_Mesas,Mesa de comedor en vidrio,Funcional,264696,157968,7,Primavera,Tienda_fisica,Suburbana,False,Si
+2026-02-17,17,2,2026,11:09:09,MBL-01050,Comedores_Mesas,Mesa de comedor 6 puestos,Funcional,238285,172843,4,Verano,En_linea,Rural,False,Si
+2026-02-18,18,2,2026,15:05:58,MBL-00851,Otros_Muebles,Biblioteca de madera,Rustico,320738,187941,8,Verano,En_linea,Suburbana,False,Si
+2026-02-18,18,2,2026,18:15:19,MBL-00477,Comedores_Mesas,Mesa de comedor en vidrio,Funcional,332834,278116,7,Primavera,En_linea,Suburbana,True,Si
+2026-02-19,19,2,2026,12:28:01,MBL-02324,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,756871,497513,,Otono,En_linea,Urbana,False,No
+2026-02-20,20,2,2026,14:44:02,MBL-01129,Salas_Sofas,Sofa reclinable doble,Funcional,870839,711509,5,Invierno,Tienda_fisica,Urbana,False,Si
+2026-02-24,24,2,2026,19:07:30,MBL-00765,Otros_Muebles,Baul decorativo,Funcional,260358,212740,5,Primavera,En_linea,Urbana,False,Si
+2026-03-04,4,3,2026,12:39:43,MBL-00434,Comedores_Mesas,Mesa auxiliar pequena,Funcional,382021,274214,4,Otono,En_linea,Rural,False,Si
+2026-03-04,4,3,2026,19:05:11,MBL-01690,Otros_Muebles,Comoda de habitacion,Funcional,1576658,1230179,3,Verano,En_linea,Rural,False,Si
+2026-03-05,5,3,2026,19:14:25,MBL-01596,Otros_Muebles,Escritorio sencillo,Funcional,1241096,851559,9,Otono,En_linea,Suburbana,True,Si
+2026-03-05,5,3,2026,13:13:58,MBL-01911,Comedores_Mesas,Mesa de comedor 4 puestos,Funcional,750088,398074,,Invierno,En_linea,Rural,True,No
+2026-03-05,5,3,2026,09:29:20,MBL-00641,Comedores_Mesas,Mesa extensible,Funcional,236128,153116,9,Invierno,En_linea,Rural,True,Si
+2026-03-06,6,3,2026,07:49:56,MBL-02149,Otros_Muebles,Tocador,Funcional,1089582,925292,,Primavera,En_linea,Urbana,True,No
+2026-03-06,6,3,2026,09:31:55,MBL-00289,Comedores_Mesas,Mesa redonda comedor,Funcional,715774,630291,3,Otono,Tienda_fisica,Urbana,False,Si
+2026-03-06,6,3,2026,11:13:06,MBL-01934,Comedores_Mesas,Mesa auxiliar pequena,Funcional,1286278,1117742,1,Primavera,Tienda_fisica,Rural,True,Si
+2026-03-07,7,3,2026,17:03:27,MBL-01062,Salas_Sofas,Sofa reclinable doble,Funcional,1971350,1634156,6,Invierno,Tienda_fisica,Suburbana,True,Si
+2026-03-07,7,3,2026,07:30:52,MBL-02351,Sillas,Silla de comedor moderna,Moderno,1344973,1200392,5,Invierno,Tienda_fisica,Rural,True,Si
+2026-03-07,7,3,2026,09:21:07,MBL-01354,Comedores_Mesas,Mesa de comedor en madera,Rustico,1505464,1317872,4,Primavera,En_linea,Urbana,True,Si
+2026-03-07,7,3,2026,16:42:41,MBL-00311,Comedores_Mesas,Mesa de comedor en vidrio,Funcional,990149,593036,4,Otono,Tienda_fisica,Suburbana,False,Si
+2026-03-08,8,3,2026,17:37:53,MBL-01944,Salas_Sofas,Sofa 3 puestos moderno,Moderno,1473826,972331,,Primavera,En_linea,Urbana,False,No
+2026-03-08,8,3,2026,12:02:36,MBL-01442,Sillas,Silla de comedor moderna,Moderno,369021,317058,2,Primavera,En_linea,Urbana,False,Si
+2026-03-08,8,3,2026,11:16:21,MBL-00997,Comedores_Mesas,Mesa rectangular moderna,Moderno,1851164,1564602,,Invierno,Tienda_fisica,Rural,True,No
+2026-03-09,9,3,2026,09:18:06,MBL-00082,Salas_Sofas,Sofa modular 3 piezas,Funcional,1321937,1130869,6,Otono,En_linea,Suburbana,False,Si
+2026-03-10,10,3,2026,07:05:21,MBL-01858,Salas_Sofas,Sofa en L pequeno,Funcional,1028971,771996,6,Verano,En_linea,Urbana,False,Si
+2026-03-11,11,3,2026,20:53:08,MBL-02008,Salas_Sofas,Sofa 3 puestos moderno,Moderno,1598079,814347,2,Verano,Tienda_fisica,Suburbana,True,Si
+2026-03-11,11,3,2026,18:47:40,MBL-00457,Sillas,Silla de madera tallada clasica,Clasico,220437,174496,3,Invierno,Tienda_fisica,Suburbana,True,Si
+2026-03-11,11,3,2026,13:09:04,MBL-01588,Comedores_Mesas,Mesa redonda comedor,Funcional,927774,688778,9,Otono,En_linea,Suburbana,False,Si
+2026-03-12,12,3,2026,17:07:26,MBL-01743,Otros_Muebles,Mueble para TV,Funcional,1584749,1271763,6,Verano,En_linea,Rural,False,Si
+2026-03-12,12,3,2026,07:47:45,MBL-01878,Comedores_Mesas,Mesa de comedor en madera,Rustico,1115049,931800,,Invierno,En_linea,Urbana,True,No
+2026-03-13,13,3,2026,08:41:45,MBL-01055,Sillas,Silla escandinava,Moderno,1996281,1113189,,Primavera,Tienda_fisica,Suburbana,False,No
+2026-03-13,13,3,2026,18:46:13,MBL-01617,Salas_Sofas,Sofa 3 puestos moderno,Moderno,1989451,1724669,8,Invierno,Tienda_fisica,Suburbana,True,Si
+2026-03-14,14,3,2026,07:29:30,MBL-01773,Sillas,Silla giratoria,Funcional,1805752,1012256,3,Otono,Tienda_fisica,Suburbana,True,Si
+2026-03-14,14,3,2026,16:01:55,MBL-01008,Comedores_Mesas,Mesa de comedor en madera,Rustico,1728552,1185793,1,Otono,Tienda_fisica,Urbana,False,Si
